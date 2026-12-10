@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "name": "Czech Republic Area Code Database",
+    "country": "Czech Republic",
+    "country_code": "+420"
+  },
+  "rows": [
+    {
+      "npa": "2",
+      "state": "Praga",
+      "primary_city": "Praga",
+      "sample_cities": "Praga"
+    },
+    {
+      "npa": "31",
+      "state": "Bohemia Central (Oeste y Sur)",
+      "primary_city": "Beroun",
+      "sample_cities": "Beroun; Příbram; Rakovník; Hořovice; Kladno"
+    },
+    {
+      "npa": "32",
+      "state": "Bohemia Central (Este y Norte)",
+      "primary_city": "Mladá Boleslav",
+      "sample_cities": "Mladá Boleslav; Kolín; Nymburk; Poděbrady; Kutná Hora"
+    },
+    {
+      "npa": "35",
+      "state": "Karlovy Vary",
+      "primary_city": "Karlovy Vary",
+      "sample_cities": "Karlovy Vary; Cheb; Sokolov; Mariánské Lázně; Františkovy Lázně"
+    },
+    {
+      "npa": "37",
+      "state": "Pilsen",
+      "primary_city": "Pilsen",
+      "sample_cities": "Pilsen; Klatovy; Tachov; Domažlice; Rokycany"
+    },
+    {
+      "npa": "38",
+      "state": "Bohemia Meridional",
+      "primary_city": "České Budějovice",
+      "sample_cities": "České Budějovice; Tábor; Písek; Jindřichův Hradec; Český Krumlov; Pelhřimov"
+    },
+    {
+      "npa": "41",
+      "state": "Ústí nad Labem (Oeste y Centro)",
+      "primary_city": "Ústí nad Labem",
+      "sample_cities": "Ústí nad Labem; Teplice; Chomutov; Louny; Most; Litvínov"
+    },
+    {
+      "npa": "46",
+      "state": "Pardubice y Sur de Hradec Králové",
+      "primary_city": "Pardubice",
+      "sample_cities": "Pardubice; Chrudim; Ústí nad Orlicí; Svitavy; Česká Třebová"
+    },
+    {
+      "npa": "47",
+      "state": "Ústí nad Labem (Norte) y Liberec (Oeste)",
+      "primary_city": "Ústí nad Labem",
+      "sample_cities": "Ústí nad Labem; Děčín; Česká Lípa; Rumburk; Varnsdorf"
+    },
+    {
+      "npa": "48",
+      "state": "Liberec",
+      "primary_city": "Liberec",
+      "sample_cities": "Liberec; Jablonec nad Nisou; Turnov; Semily"
+    },
+    {
+      "npa": "49",
+      "state": "Hradec Králové",
+      "primary_city": "Hradec Králové",
+      "sample_cities": "Hradec Králové; Trutnov; Náchod; Jičín; Rychnov nad Kněžnou"
+    },
+    {
+      "npa": "51",
+      "state": "Moravia Meridional (Sur y Este)",
+      "primary_city": "Brno",
+      "sample_cities": "Brno; Břeclav; Hodonín; Znojmo; Blansko; Vyškov"
+    },
+    {
+      "npa": "53",
+      "state": "Moravia Meridional (Área Metropolitana de Brno)",
+      "primary_city": "Brno",
+      "sample_cities": "Brno; Kuřim; Tišnov; Šlapanice"
+    },
+    {
+      "npa": "54",
+      "state": "Moravia Meridional (Centro)",
+      "primary_city": "Brno",
+      "sample_cities": "Brno; Hustopeče; Kyjov; Mikulov"
+    },
+    {
+      "npa": "55",
+      "state": "Moravia-Silesia y Zlín (Este)",
+      "primary_city": "Ostrava",
+      "sample_cities": "Ostrava; Frýdek-Místek; Karviná; Havířov; Třinec; Opava; Krnov; Bohumín"
+    },
+    {
+      "npa": "56",
+      "state": "Vysočina (Tierras Altas)",
+      "primary_city": "Jihlava",
+      "sample_cities": "Jihlava; Třebíč; Žďár nad Sázavou; Havlíčkův Brod"
+    },
+    {
+      "npa": "57",
+      "state": "Zlín",
+      "primary_city": "Zlín",
+      "sample_cities": "Zlín; Uherské Hradiště; Kroměříž; Valašské Meziříčí; Vsetín"
+    },
+    {
+      "npa": "58",
+      "state": "Olomouc",
+      "primary_city": "Olomouc",
+      "sample_cities": "Olomouc; Prostějov; Přerov; Šumperk; Jeseník"
+    }
+  ]
+}
