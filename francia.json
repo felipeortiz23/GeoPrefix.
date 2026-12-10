@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "name": "France Area Code Database",
+    "country": "France",
+    "country_code": "+33"
+  },
+  "rows": [
+    {
+      "npa": "01",
+      "state": "Île-de-France",
+      "primary_city": "París",
+      "sample_cities": "París; Versalles; Boulogne-Billancourt; Saint-Denis; Argenteuil; Montreuil; Nanterre; Créteil; Évry"
+    },
+    {
+      "npa": "02",
+      "state": "Noroeste (Bretaña, Normandía, Países del Loira, Centro-Val de Loire)",
+      "primary_city": "Nantes",
+      "sample_cities": "Nantes; Rennes; Ruan; Le Havre; Brest; Angers; Le Mans; Tours; Orleans; Caen; Saint-Malo"
+    },
+    {
+      "npa": "03",
+      "state": "Noreste (Altos de Francia, Grand Est, Borgoña-Franco Condado)",
+      "primary_city": "Lille",
+      "sample_cities": "Lille; Estrasburgo; Reims; Dijon; Metz; Nancy; Amiens; Mulhouse; Besanzón; Calais; Dunkerque"
+    },
+    {
+      "npa": "04",
+      "state": "Sureste (Auvernia-Ródano-Alpes, Provenza-Alpes-Costa Azul, Córcega)",
+      "primary_city": "Lyon",
+      "sample_cities": "Lyon; Marsella; Niza; Grenoble; Saint-Étienne; Toulon; Aix-en-Provence; Annecy; Clermont-Ferrand; Aviñón; Cannes; Ajaccio"
+    },
+    {
+      "npa": "05",
+      "state": "Suroeste (Nueva Aquitania, Occitania)",
+      "primary_city": "Toulouse",
+      "sample_cities": "Toulouse; Burdeos; Montpellier; Nimes; Perpiñán; Limoges; Poitiers; Pau; Bayona; La Rochelle; Biarritz"
+    }
+  ]
+}
