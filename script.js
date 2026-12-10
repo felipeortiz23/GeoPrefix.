@@ -8,7 +8,7 @@ let prefijos = [];
 // PAÍSES QUE UTILIZAN ARCHIVOS JSON
 // ==========================================
 
-const archivosPaises = [
+cconst archivosPaises = [
     { archivo: "usa.json", pais: "Estados Unidos" },
     { archivo: "canada.json", pais: "Canadá" },
     { archivo: "russia.json", pais: "Rusia" },
@@ -18,7 +18,8 @@ const archivosPaises = [
     { archivo: "francia.json", pais: "Francia" },
     { archivo: "republica_checa.json", pais: "República Checa" },
     { archivo: "bulgaria.json", pais: "Bulgaria" },
-    { archivo: "croacia.json", pais: "Croacia" }
+    { archivo: "croacia.json", pais: "Croacia" },
+    { archivo: "alemania.json", pais: "Alemania" }
 ];
 
 // ==========================================
