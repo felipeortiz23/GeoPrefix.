@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "name": "Bulgaria Area Code Database",
+    "country": "Bulgaria",
+    "country_code": "+359"
+  },
+  "rows": [
+    {
+      "npa": "2",
+      "state": "Sofía (Ciudad y Provincia)",
+      "primary_city": "Sofía",
+      "sample_cities": "Sofía; Pernik; Svoge; Kostinbrod; Samokov"
+    },
+    {
+      "npa": "70",
+      "state": "Oeste (Región de Sofía / Kiustendil)",
+      "primary_city": "Kyustendil",
+      "sample_cities": "Kyustendil; Dupnitsa; Radomir; Sapareva Banya"
+    },
+    {
+      "npa": "71",
+      "state": "Oeste-Centro (Región de Sofía)",
+      "primary_city": "Botevgrad",
+      "sample_cities": "Botevgrad; Etropole; Pravets; Elin Pelin; Ihtiman"
+    },
+    {
+      "npa": "72",
+      "state": "Oeste-Centro (Región de Sofía)",
+      "primary_city": "Samokov",
+      "sample_cities": "Samokov; Kostenets; Dolna Banya"
+    },
+    {
+      "npa": "74",
+      "state": "Suroeste (Blagoevgrad)",
+      "primary_city": "Blagoevgrad",
+      "sample_cities": "Blagoevgrad; Sandanski; Petrich; Gotse Delchev; Bansko"
+    },
+    {
+      "npa": "75",
+      "state": "Suroeste (Blagoevgrad / Sur)",
+      "primary_city": "Petrich",
+      "sample_cities": "Petrich; Sandanski; Melnik; Kresna"
+    },
+    {
+      "npa": "77",
+      "state": "Oeste (Pernik)",
+      "primary_city": "Pernik",
+      "sample_cities": "Pernik; Breznik; Tran; Zemen"
+    },
+    {
+      "npa": "79",
+      "state": "Oeste (Kiustendil / Sur)",
+      "primary_city": "Dupnitsa",
+      "sample_cities": "Dupnitsa; Bobov Dol; Rila; Kocherinovo"
+    },
+    {
+      "npa": "91",
+      "state": "Noroeste (Vratsa)",
+      "primary_city": "Mezdra",
+      "sample_cities": "Mezdra; Roman; Vratsa"
+    },
+    {
+      "npa": "92",
+      "state": "Noroeste (Vratsa)",
+      "primary_city": "Vratsa",
+      "sample_cities": "Vratsa; Kozloduy; Oryahovo; Byala Slatina"
+    },
+    {
+      "npa": "93",
+      "state": "Noroeste (Vidin)",
+      "primary_city": "Vidin",
+      "sample_cities": "Vidin; Belogradchik; Kula; Bregovo"
+    },
+    {
+      "npa": "94",
+      "state": "Noroeste (Vidin / Norte)",
+      "primary_city": "Vidin",
+      "sample_cities": "Vidin; Dunavtsi; Novo Selo"
+    },
+    {
+      "npa": "95",
+      "state": "Noroeste (Montana)",
+      "primary_city": "Montana",
+      "sample_cities": "Montana; Berkovitsa; Varshets; Lom"
+    },
+    {
+      "npa": "97",
+      "state": "Noroeste (Montana / Vratsa)",
+      "primary_city": "Lom",
+      "sample_cities": "Lom; Valchedram; Brusartsi"
+    },
+    {
+      "npa": "60",
+      "state": "Norte-Centro (Veliko Tarnovo / Gorna Oryahovitsa)",
+      "primary_city": "Gorna Oryahovitsa",
+      "sample_cities": "Gorna Oryahovitsa; Veliko Tarnovo; Lyaskovets; Elena; Zlataritsa"
+    },
+    {
+      "npa": "61",
+      "state": "Norte-Centro (Veliko Tarnovo)",
+      "primary_city": "Veliko Tarnovo",
+      "sample_cities": "Veliko Tarnovo; Svishtov; Pavlikeni; Polski Trambesh"
+    },
+    {
+      "npa": "63",
+      "state": "Norte-Centro (Veliko Tarnovo / Lovech)",
+      "primary_city": "Svishtov",
+      "sample_cities": "Svishtov; Strazhitsa; Suhindol"
+    },
+    {
+      "npa": "65",
+      "state": "Norte-Centro (Pleven)",
+      "primary_city": "Pleven",
+      "sample_cities": "Pleven; Cherven Bryag; Knezha; Levski; Nikopol"
+    },
+    {
+      "npa": "67",
+      "state": "Centro-Norte (Gabrovo)",
+      "primary_city": "Gabrovo",
+      "sample_cities": "Gabrovo; Sevlievo; Tryavna; Dryanovo"
+    },
+    {
+      "npa": "69",
+      "state": "Norte-Centro (Lovech)",
+      "primary_city": "Lovech",
+      "sample_cities": "Lovech; Troyan; Teteven; Lukovit"
+    },
+    {
+      "npa": "81",
+      "state": "Norte (Ruse)",
+      "primary_city": "Ruse",
+      "sample_cities": "Ruse; Byala; Vetovo; Dve Mogili"
+    },
+    {
+      "npa": "82",
+      "state": "Norte (Ruse / Danubio)",
+      "primary_city": "Ruse",
+      "sample_cities": "Ruse; Marten; Slivo Pole"
+    },
+    {
+      "npa": "84",
+      "state": "Noreste (Razgrad)",
+      "primary_city": "Razgrad",
+      "sample_cities": "Razgrad; Kubrat; Isperih; Tsar Kaloyan"
+    },
+    {
+      "npa": "86",
+      "state": "Noreste (Silistra)",
+      "primary_city": "Silistra",
+      "sample_cities": "Silistra; Tutrakan; Dulovo; Alfatar"
+    },
+    {
+      "npa": "51",
+      "state": "Este / Costa del Mar Negro (Varna)",
+      "primary_city": "Varna",
+      "sample_cities": "Varna; Provadia; Devnya; Aksakovo; Beloslav; Dolni Chiflik"
+    },
+    {
+      "npa": "52",
+      "state": "Este / Costa del Mar Negro (Varna)",
+      "primary_city": "Varna",
+      "sample_cities": "Varna; Balchik; Kavarna; Zlatni Pyasatsi"
+    },
+    {
+      "npa": "53",
+      "state": "Noreste (Shumen)",
+      "primary_city": "Shumen",
+      "sample_cities": "Shumen; Novi Pazar; Veliki Preslav; Smyadovo"
+    },
+    {
+      "npa": "54",
+      "state": "Noreste (Targovishte)",
+      "primary_city": "Targovishte",
+      "sample_cities": "Targovishte; Popovo; Omurtag; Antonovo"
+    },
+    {
+      "npa": "55",
+      "state": "Sureste / Costa del Mar Negro (Burgas)",
+      "primary_city": "Burgas",
+      "sample_cities": "Burgas; Nesebar; Pomorie; Sozopol; Tsarevo; Primorsko"
+    },
+    {
+      "npa": "56",
+      "state": "Sureste (Burgas / Interior)",
+      "primary_city": "Karnobat",
+      "sample_cities": "Karnobat; Aytos; Sungurlare; Sredets"
+    },
+    {
+      "npa": "57",
+      "state": "Noreste (Dobrich)",
+      "primary_city": "Dobrich",
+      "sample_cities": "Dobrich; Balchik; Kavarna; General Toshevo; Tervel"
+    },
+    {
+      "npa": "58",
+      "state": "Noreste (Dobrich / Interior)",
+      "primary_city": "Dobrich",
+      "sample_cities": "Dobrich; Krushari; General Toshevo"
+    },
+    {
+      "npa": "59",
+      "state": "Sureste (Burgas / Sur)",
+      "primary_city": "Tsarevo",
+      "sample_cities": "Tsarevo; Ahtopol; Malko Tarnovo; Sredets"
+    },
+    {
+      "npa": "41",
+      "state": "Centro (Stara Zagora)",
+      "primary_city": "Stara Zagora",
+      "sample_cities": "Stara Zagora; Kazanlak; Chirpan; Radnevo; Galabovo"
+    },
+    {
+      "npa": "42",
+      "state": "Centro (Stara Zagora / Kazanlak)",
+      "primary_city": "Kazanlak",
+      "sample_cities": "Kazanlak; Pavel Banya; Maglizh; Gurkovo"
+    },
+    {
+      "npa": "43",
+      "state": "Centro (Stara Zagora / Chirpan)",
+      "primary_city": "Chirpan",
+      "sample_cities": "Chirpan; Bratya Daskalovi; Opan"
+    },
+    {
+      "npa": "45",
+      "state": "Sureste (Sliven)",
+      "primary_city": "Sliven",
+      "sample_cities": "Sliven; Nova Zagora; Kotel; Tvarditsa"
+    },
+    {
+      "npa": "46",
+      "state": "Sureste (Yambol)",
+      "primary_city": "Yambol",
+      "sample_cities": "Yambol; Elhovo; Bolyarovo; Straldzha; Tundzha"
+    },
+    {
+      "npa": "47",
+      "state": "Sureste (Yambol / Sliven)",
+      "primary_city": "Yambol",
+      "sample_cities": "Yambol; Elhovo; Topolovgrad"
+    },
+    {
+      "npa": "30",
+      "state": "Sur / Ródopes (Smolyan)",
+      "primary_city": "Smolyan",
+      "sample_cities": "Smolyan; Pamporovo; Chepelare; Devin; Zlatograd; Madan"
+    },
+    {
+      "npa": "31",
+      "state": "Centro-Sur (Plovdiv)",
+      "primary_city": "Plovdiv",
+      "sample_cities": "Plovdiv; Asenovgrad; Karlovo; Parvomay; Rakovski; Stamboliyski"
+    },
+    {
+      "npa": "32",
+      "state": "Centro-Sur (Plovdiv / Ciudad)",
+      "primary_city": "Plovdiv",
+      "sample_cities": "Plovdiv; Maritsa; Rodopi"
+    },
+    {
+      "npa": "33",
+      "state": "Centro-Sur (Plovdiv / Norte)",
+      "primary_city": "Karlovo",
+      "sample_cities": "Karlovo; Sopot; Hisarya; Brezovo"
+    },
+    {
+      "npa": "34",
+      "state": "Centro-Sur (Pazardzhik)",
+      "primary_city": "Pazardzhik",
+      "sample_cities": "Pazardzhik; Panagyurishte; Peshtera; Septemvri"
+    },
+    {
+      "npa": "35",
+      "state": "Sur / Ródopes (Pazardzhik)",
+      "primary_city": "Velingrad",
+      "sample_cities": "Velingrad; Batak; Rakitovo; Sarnitsa"
+    },
+    {
+      "npa": "36",
+      "state": "Sur (Kardzhali)",
+      "primary_city": "Kardzhali",
+      "sample_cities": "Kardzhali; Momchilgrad; Dzhebel; Ardino; Krumovgrad; Kirkovo"
+    },
+    {
+      "npa": "37",
+      "state": "Sur (Haskovo)",
+      "primary_city": "Haskovo",
+      "sample_cities": "Haskovo; Dimitrovgrad; Svilengrad; Harmanli; Ivaylovgrad"
+    },
+    {
+      "npa": "38",
+      "state": "Sur (Haskovo / Dimitrovgrad)",
+      "primary_city": "Dimitrovgrad",
+      "sample_cities": "Dimitrovgrad; Mineralni Bani; Simeonovgrad"
+    },
+    {
+      "npa": "39",
+      "state": "Sur (Haskovo / Este)",
+      "primary_city": "Svilengrad",
+      "sample_cities": "Svilengrad; Lyubimets; Topolovgrad"
+    }
+  ]
+}
