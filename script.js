@@ -15,7 +15,8 @@ const archivosPaises = [
     { archivo: "ukraine.json", pais: "Ucrania" },
     { archivo: "mexico.json", pais: "México" },
     { archivo: "brasil.json", pais: "Brasil" },
-    { archivo: "francia.json", pais: "Francia" }
+    { archivo: "francia.json", pais: "Francia" },
+    { archivo: "republica_checa.json", pais: "República Checa" }
 ];
 
 // ==========================================
