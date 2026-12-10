@@ -1,0 +1,38 @@
+
+{
+  "meta": {
+    "name": "Ukraine Geographic Area Codes",
+    "version": "2025",
+    "country": "Ukraine",
+    "country_code": "+380"
+  },
+  "rows": [
+    {"npa":"31","state":"Zakarpattia Oblast","primary_city":"Uzhhorod","sample_cities":"Uzhhorod; Mukachevo"},
+    {"npa":"32","state":"Lviv Oblast","primary_city":"Lviv","sample_cities":"Lviv; Drohobych"},
+    {"npa":"33","state":"Volyn Oblast","primary_city":"Lutsk","sample_cities":"Lutsk; Kovel"},
+    {"npa":"34","state":"Ivano-Frankivsk Oblast","primary_city":"Ivano-Frankivsk","sample_cities":"Ivano-Frankivsk; Kalush"},
+    {"npa":"35","state":"Ternopil Oblast","primary_city":"Ternopil","sample_cities":"Ternopil; Chortkiv"},
+    {"npa":"36","state":"Rivne Oblast","primary_city":"Rivne","sample_cities":"Rivne; Dubno"},
+    {"npa":"37","state":"Chernivtsi Oblast","primary_city":"Chernivtsi","sample_cities":"Chernivtsi; Storozhynets"},
+    {"npa":"38","state":"Khmelnytskyi Oblast","primary_city":"Khmelnytskyi","sample_cities":"Khmelnytskyi; Kamianets-Podilskyi"},
+    {"npa":"41","state":"Zhytomyr Oblast","primary_city":"Zhytomyr","sample_cities":"Zhytomyr; Berdychiv"},
+    {"npa":"43","state":"Vinnytsia Oblast","primary_city":"Vinnytsia","sample_cities":"Vinnytsia; Zhmerynka"},
+    {"npa":"44","state":"Kyiv City","primary_city":"Kyiv","sample_cities":"Kyiv"},
+    {"npa":"45","state":"Kyiv Oblast","primary_city":"Bila Tserkva","sample_cities":"Bila Tserkva; Brovary"},
+    {"npa":"46","state":"Chernihiv Oblast","primary_city":"Chernihiv","sample_cities":"Chernihiv; Nizhyn"},
+    {"npa":"47","state":"Cherkasy Oblast","primary_city":"Cherkasy","sample_cities":"Cherkasy; Uman"},
+    {"npa":"48","state":"Odesa Oblast","primary_city":"Odesa","sample_cities":"Odesa; Izmail"},
+    {"npa":"51","state":"Mykolaiv Oblast","primary_city":"Mykolaiv","sample_cities":"Mykolaiv; Voznesensk"},
+    {"npa":"52","state":"Kirovohrad Oblast","primary_city":"Kropyvnytskyi","sample_cities":"Kropyvnytskyi; Oleksandriia"},
+    {"npa":"53","state":"Poltava Oblast","primary_city":"Poltava","sample_cities":"Poltava; Kremenchuk"},
+    {"npa":"54","state":"Sumy Oblast","primary_city":"Sumy","sample_cities":"Sumy; Konotop"},
+    {"npa":"55","state":"Kherson Oblast","primary_city":"Kherson","sample_cities":"Kherson; Nova Kakhovka"},
+    {"npa":"56","state":"Dnipropetrovsk Oblast","primary_city":"Dnipro","sample_cities":"Dnipro; Kryvyi Rih"},
+    {"npa":"57","state":"Kharkiv Oblast","primary_city":"Kharkiv","sample_cities":"Kharkiv; Izium"},
+    {"npa":"61","state":"Zaporizhzhia Oblast","primary_city":"Zaporizhzhia","sample_cities":"Zaporizhzhia; Melitopol"},
+    {"npa":"62","state":"Donetsk Oblast","primary_city":"Kramatorsk","sample_cities":"Kramatorsk; Sloviansk"},
+    {"npa":"64","state":"Luhansk Oblast","primary_city":"Sievierodonetsk","sample_cities":"Sievierodonetsk; Lysychansk"},
+    {"npa":"65","state":"Autonomous Republic of Crimea","primary_city":"Simferopol","sample_cities":"Simferopol; Yalta"},
+    {"npa":"69","state":"Sevastopol","primary_city":"Sevastopol","sample_cities":"Sevastopol"}
+  ]
+}

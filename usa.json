@@ -1,0 +1,3068 @@
+    {
+  "meta": {
+    "name": "US Area Code City Coverage Dataset",
+    "version": "2026-10",
+    "retrieved_at": "2026-10-21",
+    "npa_count": 305,
+    "state_count": 51,
+    "npa_city_pairs": 2720,
+    "snapshot_npa_count": 298,
+    "curated_overlay_count": 7,
+    "source": "Area-Code-Geolocation-Database (ravisorg), compiled from public NANPA data",
+    "source_url": "https://github.com/ravisorg/Area-Code-Geolocation-Database",
+    "license": "Source data public domain; this normalized compilation CC BY 4.0",
+    "coverage_note": "Includes area codes mapped to at least one city in the source snapshot plus curated overlays for the metros listed on this page. Newer overlays may be missing; confirm current assignments with NANPA before relying on a code."
+  },
+  "rows": [
+    {
+      "npa": "201",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 16,
+      "primary_city": "Bayonne",
+      "sample_cities": "Bayonne; Bergenfield; Cliffside Park; Englewood; Fair Lawn",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "202",
+      "state": "District of Columbia",
+      "state_code": "DC",
+      "city_count": 1,
+      "primary_city": "Washington",
+      "sample_cities": "Washington",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "203",
+      "state": "Connecticut",
+      "state_code": "CT",
+      "city_count": 16,
+      "primary_city": "Bridgeport",
+      "sample_cities": "Bridgeport; Danbury; East Haven; Meriden; Milford",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "205",
+      "state": "Alabama",
+      "state_code": "AL",
+      "city_count": 9,
+      "primary_city": "Alabaster",
+      "sample_cities": "Alabaster; Bessemer; Birmingham; Center Point; Homewood",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "206",
+      "state": "Washington",
+      "state_code": "WA",
+      "city_count": 7,
+      "primary_city": "Bainbridge Island",
+      "sample_cities": "Bainbridge Island; Burien; Des Moines; Mercer Island; Seattle",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "207",
+      "state": "Maine",
+      "state_code": "ME",
+      "city_count": 7,
+      "primary_city": "Auburn",
+      "sample_cities": "Auburn; Augusta; Bangor; Biddeford; Brunswick",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "208",
+      "state": "Idaho",
+      "state_code": "ID",
+      "city_count": 10,
+      "primary_city": "Boise",
+      "sample_cities": "Boise; Caldwell; Coeur d'Alene; Idaho Falls; Lewiston",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "209",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 10,
+      "primary_city": "Atwater",
+      "sample_cities": "Atwater; Ceres; Lodi; Los Banos; Manteca",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "210",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 1,
+      "primary_city": "San Antonio",
+      "sample_cities": "San Antonio",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "212",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 1,
+      "primary_city": "New York City",
+      "sample_cities": "New York City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "213",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 1,
+      "primary_city": "Los Angeles",
+      "sample_cities": "Los Angeles",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "214",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 24,
+      "primary_city": "Allen",
+      "sample_cities": "Allen; Arlington; Carrollton; Cedar Hill; Coppell",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "215",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 2,
+      "primary_city": "Levittown",
+      "sample_cities": "Levittown; Philadelphia",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "216",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 9,
+      "primary_city": "Brook Park",
+      "sample_cities": "Brook Park; Cleveland Heights; East Cleveland; Garfield Heights; Lakewood",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "217",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 7,
+      "primary_city": "Champaign",
+      "sample_cities": "Champaign; Charleston; Danville; Decatur; Quincy",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "218",
+      "state": "Minnesota",
+      "state_code": "MN",
+      "city_count": 3,
+      "primary_city": "Andover",
+      "sample_cities": "Andover; Duluth; Moorhead",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "219",
+      "state": "Indiana",
+      "state_code": "IN",
+      "city_count": 12,
+      "primary_city": "East Chicago",
+      "sample_cities": "East Chicago; Gary; Hammond; Highland; Hobart",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "220",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 8,
+      "primary_city": "Athens",
+      "sample_cities": "Athens; Chillicothe; Delaware; Lancaster; Marion",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "224",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 32,
+      "primary_city": "Algonquin",
+      "sample_cities": "Algonquin; Arlington Heights; Buffalo Grove; Carpentersville; Des Plaines",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "225",
+      "state": "Louisiana",
+      "state_code": "LA",
+      "city_count": 1,
+      "primary_city": "Baton Rouge",
+      "sample_cities": "Baton Rouge",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "228",
+      "state": "Mississippi",
+      "state_code": "MS",
+      "city_count": 3,
+      "primary_city": "Biloxi",
+      "sample_cities": "Biloxi; Pascagoula; West Gulfport",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "229",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 2,
+      "primary_city": "Albany",
+      "sample_cities": "Albany; Valdosta",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "231",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 3,
+      "primary_city": "Muskegon",
+      "sample_cities": "Muskegon; Norton Shores; Shelby",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "234",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 18,
+      "primary_city": "Akron",
+      "sample_cities": "Akron; Alliance; Austintown; Barberton; Boardman",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "239",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 6,
+      "primary_city": "Bonita Springs",
+      "sample_cities": "Bonita Springs; Cape Coral; Golden Gate; Lehigh Acres; Naples",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "240",
+      "state": "Maryland",
+      "state_code": "MD",
+      "city_count": 26,
+      "primary_city": "Aspen Hill",
+      "sample_cities": "Aspen Hill; Bowie; Chillum; Clinton; College Park",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "248",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 12,
+      "primary_city": "Farmington Hills",
+      "sample_cities": "Farmington Hills; Ferndale; Madison Heights; Novi; Oak Park",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "251",
+      "state": "Alabama",
+      "state_code": "AL",
+      "city_count": 2,
+      "primary_city": "Mobile",
+      "sample_cities": "Mobile; Prichard",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "252",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 6,
+      "primary_city": "Greenville",
+      "sample_cities": "Greenville; Havelock; Kinston; New Bern; Rocky Mount",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "253",
+      "state": "Washington",
+      "state_code": "WA",
+      "city_count": 10,
+      "primary_city": "Auburn",
+      "sample_cities": "Auburn; East Hill-Meridian; Federal Way; Lakewood; Parkland",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "254",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 5,
+      "primary_city": "Copperas Cove",
+      "sample_cities": "Copperas Cove; Fort Hood; Killeen; Temple; Waco",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "256",
+      "state": "Alabama",
+      "state_code": "AL",
+      "city_count": 6,
+      "primary_city": "Anniston",
+      "sample_cities": "Anniston; Decatur; Florence; Gadsden; Huntsville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "260",
+      "state": "Indiana",
+      "state_code": "IN",
+      "city_count": 1,
+      "primary_city": "Fort Wayne",
+      "sample_cities": "Fort Wayne",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "262",
+      "state": "Wisconsin",
+      "state_code": "WI",
+      "city_count": 10,
+      "primary_city": "Brookfield",
+      "sample_cities": "Brookfield; Caledonia; Kenosha; Menomonee Falls; Mequon",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "267",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 2,
+      "primary_city": "Levittown",
+      "sample_cities": "Levittown; Philadelphia",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "269",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 3,
+      "primary_city": "Battle Creek",
+      "sample_cities": "Battle Creek; Kalamazoo; Portage",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "270",
+      "state": "Kentucky",
+      "state_code": "KY",
+      "city_count": 7,
+      "primary_city": "Bowling Green",
+      "sample_cities": "Bowling Green; Elizabethtown; Henderson; Hopkinsville; Owensboro",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "272",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 5,
+      "primary_city": "Back Mountain",
+      "sample_cities": "Back Mountain; Hazleton; Scranton; Wilkes-Barre; Williamsport",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "276",
+      "state": "Virginia",
+      "state_code": "VA",
+      "city_count": 1,
+      "primary_city": "Richmond",
+      "sample_cities": "Richmond",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "279",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 1,
+      "primary_city": "Sacramento",
+      "sample_cities": "Sacramento",
+      "data_origin": "curated_overlay",
+      "note": "Overlay for 916"
+    },
+    {
+      "npa": "281",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 18,
+      "primary_city": "Alvin",
+      "sample_cities": "Alvin; Atascocita; Baytown; Channelview; Cloverleaf",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "301",
+      "state": "Maryland",
+      "state_code": "MD",
+      "city_count": 26,
+      "primary_city": "Aspen Hill",
+      "sample_cities": "Aspen Hill; Bowie; Chillum; Clinton; College Park",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "302",
+      "state": "Delaware",
+      "state_code": "DE",
+      "city_count": 3,
+      "primary_city": "Dover",
+      "sample_cities": "Dover; Newark; Wilmington",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "303",
+      "state": "Colorado",
+      "state_code": "CO",
+      "city_count": 24,
+      "primary_city": "Arvada",
+      "sample_cities": "Arvada; Aurora; Boulder; Brighton; Broomfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "304",
+      "state": "West Virginia",
+      "state_code": "WV",
+      "city_count": 6,
+      "primary_city": "Huntington",
+      "sample_cities": "Huntington; Morgantown; Parkersburg; South Charleston; Weirton",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "305",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 26,
+      "primary_city": "Aventura",
+      "sample_cities": "Aventura; Carol City; Coral Gables; Coral Terrace; Country Club",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "307",
+      "state": "Wyoming",
+      "state_code": "WY",
+      "city_count": 4,
+      "primary_city": "Casper",
+      "sample_cities": "Casper; Cheyenne; Gillette; Laramie",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "308",
+      "state": "Nebraska",
+      "state_code": "NE",
+      "city_count": 3,
+      "primary_city": "Grand Island",
+      "sample_cities": "Grand Island; Kearney; North Platte",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "309",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 9,
+      "primary_city": "Bloomington",
+      "sample_cities": "Bloomington; East Moline; East Peoria; Galesburg; Moline",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "310",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 15,
+      "primary_city": "Beverly Hills",
+      "sample_cities": "Beverly Hills; Culver City; Gardena; Hawthorne; Inglewood",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "312",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 1,
+      "primary_city": "West Chicago",
+      "sample_cities": "West Chicago",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "313",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 9,
+      "primary_city": "Allen Park",
+      "sample_cities": "Allen Park; Dearborn; Dearborn Heights; Detroit; Hamtramck",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "314",
+      "state": "Missouri",
+      "state_code": "MO",
+      "city_count": 12,
+      "primary_city": "Affton",
+      "sample_cities": "Affton; Ferguson; Florissant; Hazelwood; Kirkwood",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "315",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 5,
+      "primary_city": "Auburn",
+      "sample_cities": "Auburn; Rome; Syracuse; Utica; Watertown",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "316",
+      "state": "Kansas",
+      "state_code": "KS",
+      "city_count": 1,
+      "primary_city": "Wichita",
+      "sample_cities": "Wichita",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "317",
+      "state": "Indiana",
+      "state_code": "IN",
+      "city_count": 6,
+      "primary_city": "Carmel",
+      "sample_cities": "Carmel; Fishers; Greenwood; Indianapolis; Lawrence",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "318",
+      "state": "Louisiana",
+      "state_code": "LA",
+      "city_count": 5,
+      "primary_city": "Alexandria",
+      "sample_cities": "Alexandria; Bossier City; Ruston; Shreveport; West Monroe",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "319",
+      "state": "Iowa",
+      "state_code": "IA",
+      "city_count": 6,
+      "primary_city": "Burlington",
+      "sample_cities": "Burlington; Cedar Falls; Cedar Rapids; Iowa City; Marion",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "320",
+      "state": "Minnesota",
+      "state_code": "MN",
+      "city_count": 1,
+      "primary_city": "Saint Cloud",
+      "sample_cities": "Saint Cloud",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "321",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 20,
+      "primary_city": "Altamonte Springs",
+      "sample_cities": "Altamonte Springs; Casselberry; Kissimmee; Merritt Island; Oak Ridge",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "323",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 11,
+      "primary_city": "Bell",
+      "sample_cities": "Bell; Bell Gardens; Cudahy; East Los Angeles; Florence-Graham",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "325",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 2,
+      "primary_city": "Abilene",
+      "sample_cities": "Abilene; San Angelo",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "330",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 18,
+      "primary_city": "Akron",
+      "sample_cities": "Akron; Alliance; Austintown; Barberton; Boardman",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "331",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 25,
+      "primary_city": "Addison",
+      "sample_cities": "Addison; Bartlett; Batavia; Bensenville; Bloomingdale",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "332",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 1,
+      "primary_city": "New York City",
+      "sample_cities": "New York City",
+      "data_origin": "curated_overlay",
+      "note": "Overlay for 212/646/917 (Manhattan)"
+    },
+    {
+      "npa": "334",
+      "state": "Alabama",
+      "state_code": "AL",
+      "city_count": 8,
+      "primary_city": "Auburn",
+      "sample_cities": "Auburn; Dothan; Enterprise; Montgomery; Opelika",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "336",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 5,
+      "primary_city": "Asheboro",
+      "sample_cities": "Asheboro; Burlington; Greensboro; High Point; Winston-Salem",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "337",
+      "state": "Louisiana",
+      "state_code": "LA",
+      "city_count": 5,
+      "primary_city": "Lafayette",
+      "sample_cities": "Lafayette; Lake Charles; New Iberia; Opelousas; Sulphur",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "339",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 23,
+      "primary_city": "Arlington",
+      "sample_cities": "Arlington; Braintree; Burlington; Dedham; Lexington",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "346",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 18,
+      "primary_city": "Alvin",
+      "sample_cities": "Alvin; Atascocita; Baytown; Channelview; Cloverleaf",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "347",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 5,
+      "primary_city": "Borough of Queens",
+      "sample_cities": "Borough of Queens; Brooklyn; New York City; Staten Island; The Bronx",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "351",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 14,
+      "primary_city": "Beverly",
+      "sample_cities": "Beverly; Chelmsford; Danvers; Fitchburg; Gardner",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "352",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 4,
+      "primary_city": "Gainesville",
+      "sample_cities": "Gainesville; Oakland Park; Ocala; Spring Hill",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "360",
+      "state": "Washington",
+      "state_code": "WA",
+      "city_count": 8,
+      "primary_city": "Bellingham",
+      "sample_cities": "Bellingham; Bremerton; Lacey; Longview; Marysville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "361",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 3,
+      "primary_city": "Corpus Christi",
+      "sample_cities": "Corpus Christi; Kingsville; Victoria",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "364",
+      "state": "Kentucky",
+      "state_code": "KY",
+      "city_count": 7,
+      "primary_city": "Bowling Green",
+      "sample_cities": "Bowling Green; Elizabethtown; Henderson; Hopkinsville; Owensboro",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "385",
+      "state": "Utah",
+      "state_code": "UT",
+      "city_count": 28,
+      "primary_city": "American Fork",
+      "sample_cities": "American Fork; Clearfield; Cottonwood Heights; Draper; East Millcreek",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "386",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 7,
+      "primary_city": "Daytona Beach",
+      "sample_cities": "Daytona Beach; DeLand; Deltona; New Smyrna Beach; Ormond Beach",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "401",
+      "state": "Rhode Island",
+      "state_code": "RI",
+      "city_count": 9,
+      "primary_city": "Bristol",
+      "sample_cities": "Bristol; Cranston; East Providence; Newport East; North Providence",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "402",
+      "state": "Nebraska",
+      "state_code": "NE",
+      "city_count": 7,
+      "primary_city": "Bellevue",
+      "sample_cities": "Bellevue; Columbus; Fremont; Hastings; Lincoln",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "404",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 7,
+      "primary_city": "Atlanta",
+      "sample_cities": "Atlanta; Candler-McAfee; College Park; East Point; Forest Park",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "405",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city_count": 10,
+      "primary_city": "Bethany",
+      "sample_cities": "Bethany; Del City; Edmond; Midwest City; Moore",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "406",
+      "state": "Montana",
+      "state_code": "MT",
+      "city_count": 6,
+      "primary_city": "Billings",
+      "sample_cities": "Billings; Bozeman; Butte; Great Falls; Helena",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "407",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 15,
+      "primary_city": "Altamonte Springs",
+      "sample_cities": "Altamonte Springs; Casselberry; Kissimmee; Oak Ridge; Ocoee",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "408",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 9,
+      "primary_city": "Campbell",
+      "sample_cities": "Campbell; Gilroy; Los Gatos; Milpitas; Morgan Hill",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "409",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 4,
+      "primary_city": "Beaumont",
+      "sample_cities": "Beaumont; Galveston; Port Arthur; Texas City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "410",
+      "state": "Maryland",
+      "state_code": "MD",
+      "city_count": 31,
+      "primary_city": "Annapolis",
+      "sample_cities": "Annapolis; Arbutus; Arnold; Baltimore; Bel Air North",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "412",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 9,
+      "primary_city": "Bethel Park",
+      "sample_cities": "Bethel Park; McKeesport; Monroeville; Mount Lebanon; Penn Hills",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "413",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 7,
+      "primary_city": "Agawam",
+      "sample_cities": "Agawam; Holyoke; North Chicopee; Northampton; Pittsfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "414",
+      "state": "Wisconsin",
+      "state_code": "WI",
+      "city_count": 6,
+      "primary_city": "Franklin",
+      "sample_cities": "Franklin; Greenfield; Oak Creek; South Milwaukee; Wauwatosa",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "415",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 4,
+      "primary_city": "Novato",
+      "sample_cities": "Novato; San Anselmo; San Rafael; South San Francisco",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "417",
+      "state": "Missouri",
+      "state_code": "MO",
+      "city_count": 2,
+      "primary_city": "Joplin",
+      "sample_cities": "Joplin; Springfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "419",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 7,
+      "primary_city": "Ashland",
+      "sample_cities": "Ashland; Bowling Green; Findlay; Lima; Mansfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "423",
+      "state": "Tennessee",
+      "state_code": "TN",
+      "city_count": 7,
+      "primary_city": "Bristol",
+      "sample_cities": "Bristol; East Chattanooga; East Ridge; Johnson City; Kingsport",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "424",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 15,
+      "primary_city": "Beverly Hills",
+      "sample_cities": "Beverly Hills; Culver City; Gardena; Hawthorne; Inglewood",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "425",
+      "state": "Washington",
+      "state_code": "WA",
+      "city_count": 14,
+      "primary_city": "Bellevue",
+      "sample_cities": "Bellevue; Bothell; City of Sammamish; Cottage Lake; Edmonds",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "432",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 3,
+      "primary_city": "Big Spring",
+      "sample_cities": "Big Spring; Midland; West Odessa",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "434",
+      "state": "Virginia",
+      "state_code": "VA",
+      "city_count": 3,
+      "primary_city": "Charlottesville",
+      "sample_cities": "Charlottesville; Danville; West Lynchburg",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "435",
+      "state": "Utah",
+      "state_code": "UT",
+      "city_count": 4,
+      "primary_city": "Cedar City",
+      "sample_cities": "Cedar City; North Logan; Saint George; Tooele",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "440",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 15,
+      "primary_city": "Ashtabula",
+      "sample_cities": "Ashtabula; Eastlake; Elyria; Lorain; Mentor",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "442",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 21,
+      "primary_city": "Apple Valley",
+      "sample_cities": "Apple Valley; Barstow; Brawley; Calexico; Carlsbad",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "443",
+      "state": "Maryland",
+      "state_code": "MD",
+      "city_count": 31,
+      "primary_city": "Annapolis",
+      "sample_cities": "Annapolis; Arbutus; Arnold; Baltimore; Bel Air North",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "458",
+      "state": "Oregon",
+      "state_code": "OR",
+      "city_count": 8,
+      "primary_city": "Albany",
+      "sample_cities": "Albany; Corvallis; Grants Pass; Gresham; Medford",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "469",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 23,
+      "primary_city": "Allen",
+      "sample_cities": "Allen; Carrollton; Cedar Hill; Coppell; Dallas",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "470",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 1,
+      "primary_city": "Atlanta",
+      "sample_cities": "Atlanta",
+      "data_origin": "curated_overlay",
+      "note": "Overlay for 404/678/770"
+    },
+    {
+      "npa": "478",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 2,
+      "primary_city": "Macon",
+      "sample_cities": "Macon; Warner Robins",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "479",
+      "state": "Arkansas",
+      "state_code": "AR",
+      "city_count": 5,
+      "primary_city": "Fayetteville",
+      "sample_cities": "Fayetteville; Fort Smith; Rogers; Russellville; Springdale",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "480",
+      "state": "Arizona",
+      "state_code": "AZ",
+      "city_count": 7,
+      "primary_city": "Apache Junction",
+      "sample_cities": "Apache Junction; Chandler; Fountain Hills; Gilbert; Mesa",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "484",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 10,
+      "primary_city": "Allentown",
+      "sample_cities": "Allentown; Bethlehem; Drexel Hill; Easton; Norristown",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "501",
+      "state": "Arkansas",
+      "state_code": "AR",
+      "city_count": 6,
+      "primary_city": "Benton",
+      "sample_cities": "Benton; Conway; Hot Springs; Jacksonville; North Little Rock",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "502",
+      "state": "Kentucky",
+      "state_code": "KY",
+      "city_count": 2,
+      "primary_city": "Frankfort",
+      "sample_cities": "Frankfort; Louisville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "503",
+      "state": "Oregon",
+      "state_code": "OR",
+      "city_count": 15,
+      "primary_city": "Aloha",
+      "sample_cities": "Aloha; Beaverton; Gresham; Hillsboro; Keizer",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "504",
+      "state": "Louisiana",
+      "state_code": "LA",
+      "city_count": 7,
+      "primary_city": "Chalmette",
+      "sample_cities": "Chalmette; Harvey; Kenner; Marrero; Metairie",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "505",
+      "state": "New Mexico",
+      "state_code": "NM",
+      "city_count": 6,
+      "primary_city": "Albuquerque",
+      "sample_cities": "Albuquerque; Farmington; Gallup; Rio Rancho; Santa Fe",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "507",
+      "state": "Minnesota",
+      "state_code": "MN",
+      "city_count": 6,
+      "primary_city": "Austin",
+      "sample_cities": "Austin; Faribault; North Mankato; Owatonna; Rochester",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "508",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 11,
+      "primary_city": "Attleboro",
+      "sample_cities": "Attleboro; Barnstable; Brockton; Fall River; Framingham",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "509",
+      "state": "Washington",
+      "state_code": "WA",
+      "city_count": 9,
+      "primary_city": "Kennewick",
+      "sample_cities": "Kennewick; Opportunity; Pasco; Pullman; Spokane",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "510",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 13,
+      "primary_city": "Alameda",
+      "sample_cities": "Alameda; Berkeley; Castro Valley; El Cerrito; Fremont",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "512",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 5,
+      "primary_city": "Austin",
+      "sample_cities": "Austin; Cedar Park; Georgetown; Round Rock; San Marcos",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "513",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 7,
+      "primary_city": "Cincinnati",
+      "sample_cities": "Cincinnati; Fairfield; Hamilton; Mason; Middletown",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "515",
+      "state": "Iowa",
+      "state_code": "IA",
+      "city_count": 5,
+      "primary_city": "Ames",
+      "sample_cities": "Ames; Ankeny; Fort Dodge; Urbandale; West Des Moines",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "516",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 19,
+      "primary_city": "Baldwin",
+      "sample_cities": "Baldwin; East Meadow; Elmont; Franklin Square; Freeport",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "517",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 6,
+      "primary_city": "Adrian",
+      "sample_cities": "Adrian; Clinton; East Lansing; Jackson; Lansing",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "518",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 5,
+      "primary_city": "Rotterdam",
+      "sample_cities": "Rotterdam; Saratoga Springs; Schenectady; Troy; West Albany",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "520",
+      "state": "Arizona",
+      "state_code": "AZ",
+      "city_count": 7,
+      "primary_city": "Casa Grande",
+      "sample_cities": "Casa Grande; Catalina Foothills; Drexel Heights; Nogales; Oro Valley",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "530",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 7,
+      "primary_city": "Chico",
+      "sample_cities": "Chico; Davis; Paradise; Redding; South Lake Tahoe",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "531",
+      "state": "Nebraska",
+      "state_code": "NE",
+      "city_count": 7,
+      "primary_city": "Bellevue",
+      "sample_cities": "Bellevue; Columbus; Fremont; Hastings; Lincoln",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "539",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city_count": 4,
+      "primary_city": "Bartlesville",
+      "sample_cities": "Bartlesville; Broken Arrow; Muskogee; Tulsa",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "540",
+      "state": "Virginia",
+      "state_code": "VA",
+      "city_count": 7,
+      "primary_city": "Blacksburg",
+      "sample_cities": "Blacksburg; Cave Spring; Harrisonburg; Roanoke; Salem",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "541",
+      "state": "Oregon",
+      "state_code": "OR",
+      "city_count": 8,
+      "primary_city": "Albany",
+      "sample_cities": "Albany; Corvallis; Grants Pass; Gresham; Medford",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "551",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 16,
+      "primary_city": "Bayonne",
+      "sample_cities": "Bayonne; Bergenfield; Cliffside Park; Englewood; Fair Lawn",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "559",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 8,
+      "primary_city": "Clovis",
+      "sample_cities": "Clovis; Fresno; Hanford; Madera; Porterville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "561",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 12,
+      "primary_city": "Boca Del Mar",
+      "sample_cities": "Boca Del Mar; Boca Raton; Boynton Beach; Delray Beach; Jupiter",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "562",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 14,
+      "primary_city": "Bellflower",
+      "sample_cities": "Bellflower; Cerritos; Downey; La Habra; La Mirada",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "563",
+      "state": "Iowa",
+      "state_code": "IA",
+      "city_count": 5,
+      "primary_city": "Bettendorf",
+      "sample_cities": "Bettendorf; Clinton; Davenport; Dubuque; Muscatine",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "567",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 7,
+      "primary_city": "Ashland",
+      "sample_cities": "Ashland; Bowling Green; Findlay; Lima; Mansfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "570",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 5,
+      "primary_city": "Back Mountain",
+      "sample_cities": "Back Mountain; Hazleton; Scranton; Wilkes-Barre; Williamsport",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "571",
+      "state": "Virginia",
+      "state_code": "VA",
+      "city_count": 19,
+      "primary_city": "Alexandria",
+      "sample_cities": "Alexandria; Annandale; Arlington; Burke; Centreville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "573",
+      "state": "Missouri",
+      "state_code": "MO",
+      "city_count": 3,
+      "primary_city": "Cape Girardeau",
+      "sample_cities": "Cape Girardeau; Columbia; Jefferson City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "574",
+      "state": "Indiana",
+      "state_code": "IN",
+      "city_count": 5,
+      "primary_city": "Elkhart",
+      "sample_cities": "Elkhart; Goshen; Granger; Mishawaka; South Bend",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "575",
+      "state": "New Mexico",
+      "state_code": "NM",
+      "city_count": 6,
+      "primary_city": "Alamogordo",
+      "sample_cities": "Alamogordo; Carlsbad; Clovis; Hobbs; Las Cruces",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "580",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city_count": 6,
+      "primary_city": "Altus",
+      "sample_cities": "Altus; Ardmore; Duncan; Enid; Lawton",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "585",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 3,
+      "primary_city": "Brighton",
+      "sample_cities": "Brighton; Irondequoit; Rochester",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "586",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 7,
+      "primary_city": "Clinton",
+      "sample_cities": "Clinton; Eastpointe; Roseville; Saint Clair Shores; Shelby",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "601",
+      "state": "Mississippi",
+      "state_code": "MS",
+      "city_count": 7,
+      "primary_city": "Clinton",
+      "sample_cities": "Clinton; Jackson; Meridian; Pearl; Ridgeland",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "602",
+      "state": "Arizona",
+      "state_code": "AZ",
+      "city_count": 1,
+      "primary_city": "Phoenix",
+      "sample_cities": "Phoenix",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "603",
+      "state": "New Hampshire",
+      "state_code": "NH",
+      "city_count": 8,
+      "primary_city": "Derry",
+      "sample_cities": "Derry; Dover; East Concord; Keene; Manchester",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "605",
+      "state": "South Dakota",
+      "state_code": "SD",
+      "city_count": 5,
+      "primary_city": "Aberdeen",
+      "sample_cities": "Aberdeen; Pierre; Rapid City; Sioux Falls; Watertown",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "606",
+      "state": "Kentucky",
+      "state_code": "KY",
+      "city_count": 1,
+      "primary_city": "Ashland",
+      "sample_cities": "Ashland",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "607",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 3,
+      "primary_city": "Binghamton",
+      "sample_cities": "Binghamton; Elmira; Ithaca",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "608",
+      "state": "Wisconsin",
+      "state_code": "WI",
+      "city_count": 6,
+      "primary_city": "Beloit",
+      "sample_cities": "Beloit; Fitchburg; Janesville; Madison; North La Crosse",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "609",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 4,
+      "primary_city": "Atlantic City",
+      "sample_cities": "Atlantic City; Ewing; Trenton; Willingboro",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "610",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 10,
+      "primary_city": "Allentown",
+      "sample_cities": "Allentown; Bethlehem; Drexel Hill; Easton; Norristown",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "612",
+      "state": "Minnesota",
+      "state_code": "MN",
+      "city_count": 5,
+      "primary_city": "Crystal",
+      "sample_cities": "Crystal; Golden Valley; Minneapolis; Richfield; Saint Louis Park",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "614",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 8,
+      "primary_city": "Columbus",
+      "sample_cities": "Columbus; Dublin; Gahanna; Grove City; Hilliard",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "615",
+      "state": "Tennessee",
+      "state_code": "TN",
+      "city_count": 8,
+      "primary_city": "Brentwood",
+      "sample_cities": "Brentwood; Franklin; Gallatin; Hendersonville; Lebanon",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "616",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 6,
+      "primary_city": "Forest Hills",
+      "sample_cities": "Forest Hills; Grand Rapids; Holland; Kentwood; Walker",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "617",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 11,
+      "primary_city": "Belmont",
+      "sample_cities": "Belmont; Brookline; Cambridge; Chelsea; Everett",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "618",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 8,
+      "primary_city": "Belleville",
+      "sample_cities": "Belleville; Carbondale; Collinsville; East Alton; East Saint Louis",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "619",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 12,
+      "primary_city": "Chula Vista",
+      "sample_cities": "Chula Vista; Coronado; El Cajon; Imperial Beach; La Mesa",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "620",
+      "state": "Kansas",
+      "state_code": "KS",
+      "city_count": 4,
+      "primary_city": "Dodge City",
+      "sample_cities": "Dodge City; Emporia; Garden City; Hutchinson",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "623",
+      "state": "Arizona",
+      "state_code": "AZ",
+      "city_count": 5,
+      "primary_city": "Avondale",
+      "sample_cities": "Avondale; Glendale; Peoria; Sun City West; Surprise",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "626",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 22,
+      "primary_city": "Alhambra",
+      "sample_cities": "Alhambra; Altadena; Arcadia; Azusa; Baldwin Park",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "628",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 4,
+      "primary_city": "Novato",
+      "sample_cities": "Novato; San Anselmo; San Rafael; South San Francisco",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "629",
+      "state": "Tennessee",
+      "state_code": "TN",
+      "city_count": 8,
+      "primary_city": "Brentwood",
+      "sample_cities": "Brentwood; Franklin; Gallatin; Hendersonville; Lebanon",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "630",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 25,
+      "primary_city": "Addison",
+      "sample_cities": "Addison; Bartlett; Batavia; Bensenville; Bloomingdale",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "631",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 22,
+      "primary_city": "Brentwood",
+      "sample_cities": "Brentwood; Centereach; Central Islip; Commack; Copiague",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "636",
+      "state": "Missouri",
+      "state_code": "MO",
+      "city_count": 6,
+      "primary_city": "Ballwin",
+      "sample_cities": "Ballwin; Chesterfield; O'Fallon; Saint Charles; Saint Peters",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "641",
+      "state": "Iowa",
+      "state_code": "IA",
+      "city_count": 3,
+      "primary_city": "Marshalltown",
+      "sample_cities": "Marshalltown; Mason City; Ottumwa",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "646",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 1,
+      "primary_city": "New York City",
+      "sample_cities": "New York City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "650",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 16,
+      "primary_city": "Belmont",
+      "sample_cities": "Belmont; Burlingame; Daly City; East Palo Alto; Foster City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "651",
+      "state": "Minnesota",
+      "state_code": "MN",
+      "city_count": 14,
+      "primary_city": "Apple Valley",
+      "sample_cities": "Apple Valley; Cottage Grove; Eagan; Inver Grove Heights; Lakeville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "657",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 15,
+      "primary_city": "Anaheim",
+      "sample_cities": "Anaheim; Brea; Buena Park; Cypress; Fountain Valley",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "660",
+      "state": "Missouri",
+      "state_code": "MO",
+      "city_count": 1,
+      "primary_city": "Sedalia",
+      "sample_cities": "Sedalia",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "661",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 7,
+      "primary_city": "Bakersfield",
+      "sample_cities": "Bakersfield; Delano; Lancaster; Oildale; Palmdale",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "662",
+      "state": "Mississippi",
+      "state_code": "MS",
+      "city_count": 7,
+      "primary_city": "Clarksdale",
+      "sample_cities": "Clarksdale; Columbus; Greenville; Olive Branch; Southaven",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "667",
+      "state": "Maryland",
+      "state_code": "MD",
+      "city_count": 31,
+      "primary_city": "Annapolis",
+      "sample_cities": "Annapolis; Arbutus; Arnold; Baltimore; Bel Air North",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "669",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 9,
+      "primary_city": "Campbell",
+      "sample_cities": "Campbell; Gilroy; Los Gatos; Milpitas; Morgan Hill",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "678",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 21,
+      "primary_city": "Alpharetta",
+      "sample_cities": "Alpharetta; Atlanta; Candler-McAfee; College Park; Douglasville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "681",
+      "state": "West Virginia",
+      "state_code": "WV",
+      "city_count": 6,
+      "primary_city": "Huntington",
+      "sample_cities": "Huntington; Morgantown; Parkersburg; South Charleston; Weirton",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "682",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 15,
+      "primary_city": "Arlington",
+      "sample_cities": "Arlington; Bedford; Benbrook; Burleson; Cleburne",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "701",
+      "state": "North Dakota",
+      "state_code": "ND",
+      "city_count": 4,
+      "primary_city": "Bismarck",
+      "sample_cities": "Bismarck; Grand Forks; Minot; West Fargo",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "702",
+      "state": "Nevada",
+      "state_code": "NV",
+      "city_count": 6,
+      "primary_city": "Henderson",
+      "sample_cities": "Henderson; North Las Vegas; Paradise; Spring Valley; Sunrise Manor",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "703",
+      "state": "Virginia",
+      "state_code": "VA",
+      "city_count": 19,
+      "primary_city": "Alexandria",
+      "sample_cities": "Alexandria; Annandale; Arlington; Burke; Centreville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "704",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 9,
+      "primary_city": "Charlotte",
+      "sample_cities": "Charlotte; Concord; Huntersville; Kannapolis; Matthews",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "706",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 7,
+      "primary_city": "Athens",
+      "sample_cities": "Athens; Augusta; Columbus; Dalton; La Grange",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "707",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 11,
+      "primary_city": "Benicia",
+      "sample_cities": "Benicia; Eureka; Fairfield; Napa; Petaluma",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "708",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 21,
+      "primary_city": "Bellwood",
+      "sample_cities": "Bellwood; Berwyn; Blue Island; Burbank; Calumet City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "712",
+      "state": "Iowa",
+      "state_code": "IA",
+      "city_count": 2,
+      "primary_city": "Council Bluffs",
+      "sample_cities": "Council Bluffs; Sioux City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "713",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 18,
+      "primary_city": "Alvin",
+      "sample_cities": "Alvin; Atascocita; Baytown; Channelview; Cloverleaf",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "714",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 15,
+      "primary_city": "Anaheim",
+      "sample_cities": "Anaheim; Brea; Buena Park; Cypress; Fountain Valley",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "715",
+      "state": "Wisconsin",
+      "state_code": "WI",
+      "city_count": 4,
+      "primary_city": "Eau Claire",
+      "sample_cities": "Eau Claire; Stevens Point; Superior; Wausau",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "716",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 8,
+      "primary_city": "Buffalo",
+      "sample_cities": "Buffalo; Cheektowaga; Jamestown; Niagara Falls; North Tonawanda",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "717",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 4,
+      "primary_city": "Harrisburg",
+      "sample_cities": "Harrisburg; Lancaster; Lebanon; York",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "718",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 5,
+      "primary_city": "Borough of Queens",
+      "sample_cities": "Borough of Queens; Brooklyn; New York City; Staten Island; The Bronx",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "719",
+      "state": "Colorado",
+      "state_code": "CO",
+      "city_count": 3,
+      "primary_city": "Colorado Springs",
+      "sample_cities": "Colorado Springs; Pueblo West; Security-Widefield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "720",
+      "state": "Colorado",
+      "state_code": "CO",
+      "city_count": 24,
+      "primary_city": "Arvada",
+      "sample_cities": "Arvada; Aurora; Boulder; Brighton; Broomfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "724",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 4,
+      "primary_city": "Monroeville",
+      "sample_cities": "Monroeville; New Castle; Plum; Upper Saint Clair",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "725",
+      "state": "Nevada",
+      "state_code": "NV",
+      "city_count": 6,
+      "primary_city": "Henderson",
+      "sample_cities": "Henderson; North Las Vegas; Paradise; Spring Valley; Sunrise Manor",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "727",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 10,
+      "primary_city": "Bayonet Point",
+      "sample_cities": "Bayonet Point; Clearwater; Dunedin; Holiday; Largo",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "731",
+      "state": "Tennessee",
+      "state_code": "TN",
+      "city_count": 1,
+      "primary_city": "Jackson",
+      "sample_cities": "Jackson",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "732",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 13,
+      "primary_city": "Carteret",
+      "sample_cities": "Carteret; East Brunswick; Edison; Lakewood; New Brunswick",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "734",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 11,
+      "primary_city": "Ann Arbor",
+      "sample_cities": "Ann Arbor; Canton; Garden City; Livonia; Plymouth",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "737",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 5,
+      "primary_city": "Austin",
+      "sample_cities": "Austin; Cedar Park; Georgetown; Round Rock; San Marcos",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "740",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 8,
+      "primary_city": "Athens",
+      "sample_cities": "Athens; Chillicothe; Delaware; Lancaster; Marion",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "743",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 5,
+      "primary_city": "Asheboro",
+      "sample_cities": "Asheboro; Burlington; Greensboro; High Point; Winston-Salem",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "747",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 6,
+      "primary_city": "Agoura Hills",
+      "sample_cities": "Agoura Hills; Burbank; Calabasas; La Cañada Flintridge; North Glendale",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "754",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 19,
+      "primary_city": "Coconut Creek",
+      "sample_cities": "Coconut Creek; Cooper City; Coral Springs; Dania Beach; Davie",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "757",
+      "state": "Virginia",
+      "state_code": "VA",
+      "city_count": 7,
+      "primary_city": "Chesapeake",
+      "sample_cities": "Chesapeake; Hampton; Newport News; Norfolk; Portsmouth",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "760",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 21,
+      "primary_city": "Apple Valley",
+      "sample_cities": "Apple Valley; Barstow; Brawley; Calexico; Carlsbad",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "762",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 7,
+      "primary_city": "Athens",
+      "sample_cities": "Athens; Augusta; Columbus; Dalton; La Grange",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "763",
+      "state": "Minnesota",
+      "state_code": "MN",
+      "city_count": 9,
+      "primary_city": "Blaine",
+      "sample_cities": "Blaine; Brooklyn Center; Brooklyn Park; Champlin; Fridley",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "765",
+      "state": "Indiana",
+      "state_code": "IN",
+      "city_count": 6,
+      "primary_city": "Anderson",
+      "sample_cities": "Anderson; Kokomo; Marion; Muncie; Richmond",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "769",
+      "state": "Mississippi",
+      "state_code": "MS",
+      "city_count": 7,
+      "primary_city": "Clinton",
+      "sample_cities": "Clinton; Jackson; Meridian; Pearl; Ridgeland",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "770",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 19,
+      "primary_city": "Alpharetta",
+      "sample_cities": "Alpharetta; Atlanta; College Park; Douglasville; Duluth",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "771",
+      "state": "District of Columbia",
+      "state_code": "DC",
+      "city_count": 1,
+      "primary_city": "Washington",
+      "sample_cities": "Washington",
+      "data_origin": "curated_overlay",
+      "note": "Overlay for 202"
+    },
+    {
+      "npa": "772",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 4,
+      "primary_city": "Fort Pierce South",
+      "sample_cities": "Fort Pierce South; Palm City; Port Saint Lucie; Vero Beach South",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "773",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 1,
+      "primary_city": "West Chicago",
+      "sample_cities": "West Chicago",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "774",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 11,
+      "primary_city": "Attleboro",
+      "sample_cities": "Attleboro; Barnstable; Brockton; Fall River; Framingham",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "775",
+      "state": "Nevada",
+      "state_code": "NV",
+      "city_count": 4,
+      "primary_city": "Carson City",
+      "sample_cities": "Carson City; Pahrump; Reno; Sparks",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "779",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 12,
+      "primary_city": "Belvidere",
+      "sample_cities": "Belvidere; Crystal Lake; DeKalb; Freeport; Joliet",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "781",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 23,
+      "primary_city": "Arlington",
+      "sample_cities": "Arlington; Braintree; Burlington; Dedham; Lexington",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "785",
+      "state": "Kansas",
+      "state_code": "KS",
+      "city_count": 5,
+      "primary_city": "Hays",
+      "sample_cities": "Hays; Lawrence; Manhattan; Salina; Topeka",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "786",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 26,
+      "primary_city": "Aventura",
+      "sample_cities": "Aventura; Carol City; Coral Gables; Coral Terrace; Country Club",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "801",
+      "state": "Utah",
+      "state_code": "UT",
+      "city_count": 28,
+      "primary_city": "American Fork",
+      "sample_cities": "American Fork; Clearfield; Cottonwood Heights; Draper; East Millcreek",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "802",
+      "state": "Vermont",
+      "state_code": "VT",
+      "city_count": 2,
+      "primary_city": "Montpelier",
+      "sample_cities": "Montpelier; South Burlington",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "803",
+      "state": "South Carolina",
+      "state_code": "SC",
+      "city_count": 5,
+      "primary_city": "Aiken",
+      "sample_cities": "Aiken; Rock Hill; Saint Andrews; Sumter; West Columbia",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "804",
+      "state": "Virginia",
+      "state_code": "VA",
+      "city_count": 5,
+      "primary_city": "Hopewell",
+      "sample_cities": "Hopewell; Mechanicsville; Petersburg; Richmond; Tuckahoe",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "805",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 16,
+      "primary_city": "Atascadero",
+      "sample_cities": "Atascadero; Camarillo; Goleta; Lompoc; Moorpark",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "806",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 3,
+      "primary_city": "Amarillo",
+      "sample_cities": "Amarillo; Lubbock; Plainview",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "808",
+      "state": "Hawaii",
+      "state_code": "HI",
+      "city_count": 9,
+      "primary_city": "Hilo",
+      "sample_cities": "Hilo; Honolulu; Kahului; Kailua-Kona; Kāne‘ohe",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "810",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 3,
+      "primary_city": "Burton",
+      "sample_cities": "Burton; Flint; Port Huron",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "812",
+      "state": "Indiana",
+      "state_code": "IN",
+      "city_count": 7,
+      "primary_city": "Bloomington",
+      "sample_cities": "Bloomington; Clarksville; Columbus; Evansville; Jeffersonville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "813",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 9,
+      "primary_city": "Brandon",
+      "sample_cities": "Brandon; Citrus Park; Greater Northdale; Lake Magdalene; Land O' Lakes",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "814",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 4,
+      "primary_city": "Altoona",
+      "sample_cities": "Altoona; Erie; Johnstown; State College",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "815",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 12,
+      "primary_city": "Belvidere",
+      "sample_cities": "Belvidere; Crystal Lake; DeKalb; Freeport; Joliet",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "816",
+      "state": "Missouri",
+      "state_code": "MO",
+      "city_count": 10,
+      "primary_city": "Belton",
+      "sample_cities": "Belton; Blue Springs; Gladstone; Grandview; Independence",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "817",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 15,
+      "primary_city": "Arlington",
+      "sample_cities": "Arlington; Bedford; Benbrook; Burleson; Cleburne",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "818",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 6,
+      "primary_city": "Agoura Hills",
+      "sample_cities": "Agoura Hills; Burbank; Calabasas; La Cañada Flintridge; North Glendale",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "828",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 2,
+      "primary_city": "Asheville",
+      "sample_cities": "Asheville; Hickory",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "830",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 5,
+      "primary_city": "Del Rio",
+      "sample_cities": "Del Rio; Eagle Pass; Kerrville; New Braunfels; Seguin",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "831",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 7,
+      "primary_city": "Hollister",
+      "sample_cities": "Hollister; Marina; Monterey; Salinas; Santa Cruz",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "832",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 18,
+      "primary_city": "Alvin",
+      "sample_cities": "Alvin; Atascocita; Baytown; Channelview; Cloverleaf",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "837",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 1,
+      "primary_city": "Redding",
+      "sample_cities": "Redding",
+      "data_origin": "curated_overlay",
+      "note": "Overlay for 530"
+    },
+    {
+      "npa": "843",
+      "state": "South Carolina",
+      "state_code": "SC",
+      "city_count": 7,
+      "primary_city": "Florence",
+      "sample_cities": "Florence; Goose Creek; Hilton Head Island; Mount Pleasant; North Charleston",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "845",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 6,
+      "primary_city": "Kingston",
+      "sample_cities": "Kingston; Middletown; New City; Newburgh; Poughkeepsie",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "847",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 32,
+      "primary_city": "Algonquin",
+      "sample_cities": "Algonquin; Arlington Heights; Buffalo Grove; Carpentersville; Des Plaines",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "848",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 13,
+      "primary_city": "Carteret",
+      "sample_cities": "Carteret; East Brunswick; Edison; Lakewood; New Brunswick",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "850",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 8,
+      "primary_city": "Bellview",
+      "sample_cities": "Bellview; Brent; Ferry Pass; Fort Walton Beach; Panama City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "854",
+      "state": "South Carolina",
+      "state_code": "SC",
+      "city_count": 7,
+      "primary_city": "Florence",
+      "sample_cities": "Florence; Goose Creek; Hilton Head Island; Mount Pleasant; North Charleston",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "856",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 7,
+      "primary_city": "Bridgeton",
+      "sample_cities": "Bridgeton; Camden; Cherry Hill; Millville; Pennsauken",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "857",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 11,
+      "primary_city": "Belmont",
+      "sample_cities": "Belmont; Brookline; Cambridge; Chelsea; Everett",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "858",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 1,
+      "primary_city": "Poway",
+      "sample_cities": "Poway",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "859",
+      "state": "Kentucky",
+      "state_code": "KY",
+      "city_count": 4,
+      "primary_city": "Covington",
+      "sample_cities": "Covington; Florence; Lexington; Richmond",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "860",
+      "state": "Connecticut",
+      "state_code": "CT",
+      "city_count": 11,
+      "primary_city": "Bristol",
+      "sample_cities": "Bristol; East Hartford; Manchester; Middletown; New Britain",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "862",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 20,
+      "primary_city": "Belleville",
+      "sample_cities": "Belleville; Bloomfield; Clifton; East Orange; Garfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "863",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 2,
+      "primary_city": "Lakeland",
+      "sample_cities": "Lakeland; Winter Haven",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "864",
+      "state": "South Carolina",
+      "state_code": "SC",
+      "city_count": 6,
+      "primary_city": "Anderson",
+      "sample_cities": "Anderson; Greenville; Greenwood; Spartanburg; Taylors",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "865",
+      "state": "Tennessee",
+      "state_code": "TN",
+      "city_count": 3,
+      "primary_city": "Knoxville",
+      "sample_cities": "Knoxville; Maryville; Oak Ridge",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "870",
+      "state": "Arkansas",
+      "state_code": "AR",
+      "city_count": 6,
+      "primary_city": "El Dorado",
+      "sample_cities": "El Dorado; Jonesboro; Paragould; Pine Bluff; Texarkana",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "872",
+      "state": "Illinois",
+      "state_code": "IL",
+      "city_count": 1,
+      "primary_city": "Chicago",
+      "sample_cities": "Chicago",
+      "data_origin": "curated_overlay",
+      "note": "Overlay for 312/773"
+    },
+    {
+      "npa": "878",
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "city_count": 10,
+      "primary_city": "Bethel Park",
+      "sample_cities": "Bethel Park; McKeesport; Monroeville; Mount Lebanon; New Castle",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "901",
+      "state": "Tennessee",
+      "state_code": "TN",
+      "city_count": 4,
+      "primary_city": "Bartlett",
+      "sample_cities": "Bartlett; Collierville; Germantown; Memphis",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "903",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 9,
+      "primary_city": "Corsicana",
+      "sample_cities": "Corsicana; Denison; Greenville; Longview; Marshall",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "904",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 3,
+      "primary_city": "Jacksonville",
+      "sample_cities": "Jacksonville; Jacksonville Beach; Lakeside",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "907",
+      "state": "Alaska",
+      "state_code": "AK",
+      "city_count": 6,
+      "primary_city": "Anchorage",
+      "sample_cities": "Anchorage; College; Fairbanks; Juneau; Ketchikan",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "908",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 10,
+      "primary_city": "Cranford",
+      "sample_cities": "Cranford; Elizabeth; Hillside; Linden; Roselle",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "909",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 18,
+      "primary_city": "Chino",
+      "sample_cities": "Chino; Chino Hills; Claremont; Colton; Diamond Bar",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "910",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 5,
+      "primary_city": "Fayetteville",
+      "sample_cities": "Fayetteville; Fort Bragg; Jacksonville; Lumberton; Wilmington",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "912",
+      "state": "Georgia",
+      "state_code": "GA",
+      "city_count": 3,
+      "primary_city": "Hinesville",
+      "sample_cities": "Hinesville; Savannah; Statesboro",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "913",
+      "state": "Kansas",
+      "state_code": "KS",
+      "city_count": 8,
+      "primary_city": "Kansas City",
+      "sample_cities": "Kansas City; Leavenworth; Leawood; Lenexa; Olathe",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "914",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 8,
+      "primary_city": "Harrison",
+      "sample_cities": "Harrison; Mount Vernon; New Rochelle; Ossining; Peekskill",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "915",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 2,
+      "primary_city": "El Paso",
+      "sample_cities": "El Paso; Socorro",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "916",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 16,
+      "primary_city": "Arden-Arcade",
+      "sample_cities": "Arden-Arcade; Carmichael; Citrus Heights; Elk Grove; Florin",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "917",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 5,
+      "primary_city": "Borough of Queens",
+      "sample_cities": "Borough of Queens; Brooklyn; New York City; Staten Island; The Bronx",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "918",
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "city_count": 4,
+      "primary_city": "Bartlesville",
+      "sample_cities": "Bartlesville; Broken Arrow; Muskogee; Tulsa",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "919",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 7,
+      "primary_city": "Apex",
+      "sample_cities": "Apex; Cary; Chapel Hill; Durham; Goldsboro",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "920",
+      "state": "Wisconsin",
+      "state_code": "WI",
+      "city_count": 9,
+      "primary_city": "Appleton",
+      "sample_cities": "Appleton; De Pere; Green Bay; Manitowoc; Neenah",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "925",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 15,
+      "primary_city": "Antioch",
+      "sample_cities": "Antioch; Bay Point; Brentwood; Concord; Danville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "928",
+      "state": "Arizona",
+      "state_code": "AZ",
+      "city_count": 8,
+      "primary_city": "Bullhead City",
+      "sample_cities": "Bullhead City; Flagstaff; Fortuna Foothills; Kingman; Lake Havasu City",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "929",
+      "state": "New York",
+      "state_code": "NY",
+      "city_count": 5,
+      "primary_city": "Borough of Queens",
+      "sample_cities": "Borough of Queens; Brooklyn; New York City; Staten Island; The Bronx",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "930",
+      "state": "Indiana",
+      "state_code": "IN",
+      "city_count": 7,
+      "primary_city": "Bloomington",
+      "sample_cities": "Bloomington; Clarksville; Columbus; Evansville; Jeffersonville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "931",
+      "state": "Tennessee",
+      "state_code": "TN",
+      "city_count": 3,
+      "primary_city": "Clarksville",
+      "sample_cities": "Clarksville; Columbia; Cookeville",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "936",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 4,
+      "primary_city": "Conroe",
+      "sample_cities": "Conroe; Huntsville; Lufkin; Nacogdoches",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "937",
+      "state": "Ohio",
+      "state_code": "OH",
+      "city_count": 13,
+      "primary_city": "Beavercreek",
+      "sample_cities": "Beavercreek; Centerville; Dayton; Fairborn; Huber Heights",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "940",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 3,
+      "primary_city": "Denton",
+      "sample_cities": "Denton; Lewisville; Wichita Falls",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "941",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 5,
+      "primary_city": "North Port",
+      "sample_cities": "North Port; Port Charlotte; Punta Gorda; Sarasota; South Bradenton",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "945",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 1,
+      "primary_city": "Dallas",
+      "sample_cities": "Dallas",
+      "data_origin": "curated_overlay",
+      "note": "Overlay for 214/469"
+    },
+    {
+      "npa": "947",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 12,
+      "primary_city": "Farmington Hills",
+      "sample_cities": "Farmington Hills; Ferndale; Madison Heights; Novi; Oak Park",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "949",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 13,
+      "primary_city": "Aliso Viejo",
+      "sample_cities": "Aliso Viejo; Costa Mesa; Dana Point; Irvine; Laguna Beach",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "951",
+      "state": "California",
+      "state_code": "CA",
+      "city_count": 10,
+      "primary_city": "Banning",
+      "sample_cities": "Banning; Corona; Hemet; Moreno Valley; Murrieta",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "952",
+      "state": "Minnesota",
+      "state_code": "MN",
+      "city_count": 8,
+      "primary_city": "Bloomington",
+      "sample_cities": "Bloomington; Burnsville; Chanhassen; Eden Prairie; Edina",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "954",
+      "state": "Florida",
+      "state_code": "FL",
+      "city_count": 19,
+      "primary_city": "Coconut Creek",
+      "sample_cities": "Coconut Creek; Cooper City; Coral Springs; Dania Beach; Davie",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "956",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 10,
+      "primary_city": "Brownsville",
+      "sample_cities": "Brownsville; Edinburg; Harlingen; Laredo; McAllen",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "959",
+      "state": "Connecticut",
+      "state_code": "CT",
+      "city_count": 11,
+      "primary_city": "Bristol",
+      "sample_cities": "Bristol; East Hartford; Manchester; Middletown; New Britain",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "970",
+      "state": "Colorado",
+      "state_code": "CO",
+      "city_count": 4,
+      "primary_city": "Fort Collins",
+      "sample_cities": "Fort Collins; Grand Junction; Greeley; Loveland",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "971",
+      "state": "Oregon",
+      "state_code": "OR",
+      "city_count": 15,
+      "primary_city": "Aloha",
+      "sample_cities": "Aloha; Beaverton; Gresham; Hillsboro; Keizer",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "972",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 23,
+      "primary_city": "Allen",
+      "sample_cities": "Allen; Carrollton; Cedar Hill; Coppell; Dallas",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "973",
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "city_count": 18,
+      "primary_city": "Belleville",
+      "sample_cities": "Belleville; Bloomfield; Clifton; East Orange; Garfield",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "978",
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "city_count": 14,
+      "primary_city": "Beverly",
+      "sample_cities": "Beverly; Chelmsford; Danvers; Fitchburg; Gardner",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "979",
+      "state": "Texas",
+      "state_code": "TX",
+      "city_count": 3,
+      "primary_city": "Bryan",
+      "sample_cities": "Bryan; College Station; Lake Jackson",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "980",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 9,
+      "primary_city": "Charlotte",
+      "sample_cities": "Charlotte; Concord; Huntersville; Kannapolis; Matthews",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "984",
+      "state": "North Carolina",
+      "state_code": "NC",
+      "city_count": 7,
+      "primary_city": "Apex",
+      "sample_cities": "Apex; Cary; Chapel Hill; Durham; Goldsboro",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "985",
+      "state": "Louisiana",
+      "state_code": "LA",
+      "city_count": 3,
+      "primary_city": "Houma",
+      "sample_cities": "Houma; Laplace; Slidell",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    },
+    {
+      "npa": "989",
+      "state": "Michigan",
+      "state_code": "MI",
+      "city_count": 4,
+      "primary_city": "Bay City",
+      "sample_cities": "Bay City; Midland; Mount Pleasant; Saginaw",
+      "data_origin": "snapshot",
+      "note": "NPA mapped to at least one city in the source snapshot"
+    }
+  ]
+}
