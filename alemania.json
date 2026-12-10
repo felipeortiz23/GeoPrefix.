@@ -1,0 +1,477 @@
+{
+  "meta": {
+    "name": "Germany Area Code Database",
+    "country": "Germany",
+    "country_code": "+49"
+  },
+  "rows": [
+    {
+      "npa": "30",
+      "state": "Berlín",
+      "primary_city": "Berlín",
+      "sample_cities": "Berlín"
+    },
+    {
+      "npa": "33",
+      "state": "Brandeburgo",
+      "primary_city": "Potsdam",
+      "sample_cities": "Potsdam; Frankfurt (Oder); Eberswalde; Neuruppin; Brandenburg an der Havel"
+    },
+    {
+      "npa": "34",
+      "state": "Sajonia-Anhalt y Sajonia Noroeste",
+      "primary_city": "Leipzig",
+      "sample_cities": "Leipzig; Halle (Saale); Dessau; Lutherstadt Wittenberg; Delitzsch"
+    },
+    {
+      "npa": "35",
+      "state": "Sajonia Este (Lusacia)",
+      "primary_city": "Dresde",
+      "sample_cities": "Dresde; Bautzen; Görlitz; Meißen; Hoyerswerda"
+    },
+    {
+      "npa": "36",
+      "state": "Turingia",
+      "primary_city": "Erfurt",
+      "sample_cities": "Erfurt; Jena; Gera; Weimar; Gotha; Ilmenau"
+    },
+    {
+      "npa": "37",
+      "state": "Sajonia Suroeste (Erzgebirge / Vogtland)",
+      "primary_city": "Chemnitz",
+      "sample_cities": "Chemnitz; Zwickau; Plauen; Freiberg; Annaberg-Buchholz"
+    },
+    {
+      "npa": "38",
+      "state": "Mecklemburgo-Pomerania Occidental",
+      "primary_city": "Rostock",
+      "sample_cities": "Rostock; Stralsund; Greifswald; Wismar; Neubrandenburg"
+    },
+    {
+      "npa": "39",
+      "state": "Sajonia-Anhalt y Brandeburgo",
+      "primary_city": "Magdeburgo",
+      "sample_cities": "Magdeburgo; Stendal; Halberstadt; Quedlinburg; Neuruppin"
+    },
+    {
+      "npa": "40",
+      "state": "Hamburgo y Sur de Schleswig-Holstein",
+      "primary_city": "Hamburgo",
+      "sample_cities": "Hamburgo; Ahrensburg; Reinbek; Norderstedt"
+    },
+    {
+      "npa": "41",
+      "state": "Schleswig-Holstein Sureste / Hamburgo Norte",
+      "primary_city": "Elmshorn",
+      "sample_cities": "Elmshorn; Pinneberg; Bad Segeberg; Kaltenkirchen; Lauenburg"
+    },
+    {
+      "npa": "42",
+      "state": "Bremen y Baja Sajonia Norte",
+      "primary_city": "Bremen",
+      "sample_cities": "Bremen; Bremerhaven; Delmenhorst; Verden; Rotenburg (Wümme)"
+    },
+    {
+      "npa": "43",
+      "state": "Schleswig-Holstein Este / Kiel",
+      "primary_city": "Kiel",
+      "sample_cities": "Kiel; Eckernförde; Plön; Preetz"
+    },
+    {
+      "npa": "44",
+      "state": "Baja Sajonia Noroeste / Oldenburg",
+      "primary_city": "Oldenburg",
+      "sample_cities": "Oldenburg; Wilhelmshaven; Cloppenburg; Jever; Rastede"
+    },
+    {
+      "npa": "45",
+      "state": "Schleswig-Holstein Sureste / Lübeck",
+      "primary_city": "Lübeck",
+      "sample_cities": "Lübeck; Bad Oldesloe; Eutin; Neustadt in Holstein"
+    },
+    {
+      "npa": "46",
+      "state": "Schleswig-Holstein Norte",
+      "primary_city": "Flensburg",
+      "sample_cities": "Flensburg; Schleswig; Husum; Westerland (Sylt)"
+    },
+    {
+      "npa": "47",
+      "state": "Baja Sajonia Elba-Weser",
+      "primary_city": "Cuxhaven",
+      "sample_cities": "Cuxhaven; Stade; Buxtehude; Bremervörde; Hemmoor"
+    },
+    {
+      "npa": "48",
+      "state": "Schleswig-Holstein Centro",
+      "primary_city": "Neumünster",
+      "sample_cities": "Neumünster; Rendsburg; Heide; Itzehoe"
+    },
+    {
+      "npa": "49",
+      "state": "Baja Sajonia Frisia Oriental",
+      "primary_city": "Leer",
+      "sample_cities": "Leer; Emden; Aurich; Norden; Papenburg"
+    },
+    {
+      "npa": "50",
+      "state": "Baja Sajonia Centro / Hannover",
+      "primary_city": "Hannover",
+      "sample_cities": "Hannover; Neustadt am Rübenberge; Burgdorf; Barsinghausen"
+    },
+    {
+      "npa": "51",
+      "state": "Baja Sajonia Sur / Hildesheim",
+      "primary_city": "Hildesheim",
+      "sample_cities": "Hildesheim; Hameln; Celle; Holzminden; Alfeld"
+    },
+    {
+      "npa": "52",
+      "state": "Renania del Norte-Westfalia Noreste",
+      "primary_city": "Bielefeld",
+      "sample_cities": "Bielefeld; Herford; Detmold; Gütersloh; Paderborn; Höxter"
+    },
+    {
+      "npa": "53",
+      "state": "Baja Sajonia Sureste / Braunschweig",
+      "primary_city": "Braunschweig",
+      "sample_cities": "Braunschweig; Wolfsburg; Salzgitter; Goslar; Wolfenbüttel"
+    },
+    {
+      "npa": "54",
+      "state": "Baja Sajonia Suroeste / Osnabrück",
+      "primary_city": "Osnabrück",
+      "sample_cities": "Osnabrück; Quakenbrück; Diepholz; Ibbenbüren"
+    },
+    {
+      "npa": "55",
+      "state": "Baja Sajonia Sur / Gotinga",
+      "primary_city": "Gotinga",
+      "sample_cities": "Gotinga; Hann. Münden; Northeim; Osterode am Harz; Einbeck"
+    },
+    {
+      "npa": "56",
+      "state": "Hesse Norte / Kassel",
+      "primary_city": "Kassel",
+      "sample_cities": "Kassel; Marburg; Korbach; Eschwege; Hofgeismar"
+    },
+    {
+      "npa": "57",
+      "state": "Renania del Norte-Westfalia Norte",
+      "primary_city": "Minden",
+      "sample_cities": "Minden; Bad Oeynhausen; Stadthagen; Lübbecke"
+    },
+    {
+      "npa": "58",
+      "state": "Baja Sajonia Este / Uelzen",
+      "primary_city": "Uelzen",
+      "sample_cities": "Uelzen; Soltau; Lüneburg; Lüchow; Dannenberg (Elbe)"
+    },
+    {
+      "npa": "59",
+      "state": "Baja Sajonia Oeste / Emsland",
+      "primary_city": "Lingen (Ems)",
+      "sample_cities": "Lingen (Ems); Nordhorn; Rheine; Meppen"
+    },
+    {
+      "npa": "20",
+      "state": "Renania del Norte-Westfalia (Cuenca del Ruhr y Bajo Rin)",
+      "primary_city": "Essen",
+      "sample_cities": "Essen; Duisburg; Bochum; Dortmund; Gelsenkirchen; Oberhausen"
+    },
+    {
+      "npa": "21",
+      "state": "Renania del Norte-Westfalia (Düsseldorf y Bergisches Land)",
+      "primary_city": "Düsseldorf",
+      "sample_cities": "Düsseldorf; Wuppertal; Solingen; Leverkusen; Mönchengladbach; Krefeld"
+    },
+    {
+      "npa": "22",
+      "state": "Renania del Norte-Westfalia (Colonia y Bonn)",
+      "primary_city": "Colonia",
+      "sample_cities": "Colonia; Bonn; Bergisch Gladbach; Siegburg; Euskirchen"
+    },
+    {
+      "npa": "23",
+      "state": "Renania del Norte-Westfalia (Ruhr Este y Sauerland)",
+      "primary_city": "Dortmund",
+      "sample_cities": "Dortmund; Hagen; Hamm; Iserlohn; Lüdenscheid; Arnsberg"
+    },
+    {
+      "npa": "24",
+      "state": "Renania del Norte-Westfalia Oeste / Aquisgrán",
+      "primary_city": "Aquisgrán",
+      "sample_cities": "Aquisgrán; Düren; Jülich; Heinsberg; Erkelenz"
+    },
+    {
+      "npa": "25",
+      "state": "Renania del Norte-Westfalia Norte / Münsterland",
+      "primary_city": "Münster",
+      "sample_cities": "Münster; Coesfeld; Warendorf; Ahlen; Lüdinghausen"
+    },
+    {
+      "npa": "26",
+      "state": "Renania-Palatinado Norte / Eifel",
+      "primary_city": "Coblenza",
+      "sample_cities": "Coblenza; Neuwied; Mayen; Andernach; Daun"
+    },
+    {
+      "npa": "27",
+      "state": "Renania del Norte-Westfalia Sureste / Siegerland",
+      "primary_city": "Siegen",
+      "sample_cities": "Siegen; Olpe; Betzdorf; Dillenburg"
+    },
+    {
+      "npa": "28",
+      "state": "Renania del Norte-Westfalia Noroeste / Kleve",
+      "primary_city": "Kleve",
+      "sample_cities": "Kleve; Wesel; Geldern; Goch; Emmerich am Rhein"
+    },
+    {
+      "npa": "29",
+      "state": "Renania del Norte-Westfalia Centro-Este / Lippstadt",
+      "primary_city": "Lippstadt",
+      "sample_cities": "Lippstadt; Soest; Meschede; Brilon"
+    },
+    {
+      "npa": "60",
+      "state": "Hesse Centro / Fráncfort y Giessen",
+      "primary_city": "Fráncfort del Meno",
+      "sample_cities": "Fráncfort del Meno; Offenbach am Main; Giessen; Wetzlar"
+    },
+    {
+      "npa": "61",
+      "state": "Hesse Sur / Wiesbaden y Darmstadt",
+      "primary_city": "Wiesbaden",
+      "sample_cities": "Wiesbaden; Maguncia; Darmstadt; Rüsselsheim; Bad Homburg"
+    },
+    {
+      "npa": "62",
+      "state": "Renania-Palatinado Sur / Rin-Meno y Worms",
+      "primary_city": "Worms",
+      "sample_cities": "Worms; Maguncia; Alzey; Ingelheim am Rhein"
+    },
+    {
+      "npa": "63",
+      "state": "Renania-Palatinado Centro-Sur / Kaiserslautern y Palatinado",
+      "primary_city": "Kaiserslautern",
+      "sample_cities": "Kaiserslautern; Neustadt an der Weinstraße; Pirmasens; Landau in der Pfalz"
+    },
+    {
+      "npa": "64",
+      "state": "Hesse Centro-Norte / Fulda y Marburg",
+      "primary_city": "Marburgo",
+      "sample_cities": "Marburgo; Lauterbach; Alsfeld; Frankenberg"
+    },
+    {
+      "npa": "65",
+      "state": "Renania-Palatinado Oeste / Tréveris y Bitburg",
+      "primary_city": "Tréveris",
+      "sample_cities": "Tréveris; Bitburg; Bernkastel-Kues; Wittlich; Gerolstein"
+    },
+    {
+      "npa": "66",
+      "state": "Hesse Este / Fulda y Bad Hersfeld",
+      "primary_city": "Fulda",
+      "sample_cities": "Fulda; Bad Hersfeld; Lauterbach; Hünfeld"
+    },
+    {
+      "npa": "67",
+      "state": "Renania-Palatinado Centro / Bad Kreuznach e Idar-Oberstein",
+      "primary_city": "Bad Kreuznach",
+      "sample_cities": "Bad Kreuznach; Idar-Oberstein; Kirn; Simmern"
+    },
+    {
+      "npa": "68",
+      "state": "Sarre",
+      "primary_city": "Saarbrücken",
+      "sample_cities": "Saarbrücken; Neunkirchen; Homburg; Merzig; St. Wendel"
+    },
+    {
+      "npa": "69",
+      "state": "Hesse Sur-Este / Hanau y Aschaffenburg",
+      "primary_city": "Hanau",
+      "sample_cities": "Hanau; Aschaffenburg; Gelnhausen; Büdingen"
+    },
+    {
+      "npa": "70",
+      "state": "Baden-Wurtemberg Norte / Heilbronn y Pforzheim",
+      "primary_city": "Heilbronn",
+      "sample_cities": "Heilbronn; Pforzheim; Schwäbisch Hall; Crailsheim; Mosbach"
+    },
+    {
+      "npa": "71",
+      "state": "Baden-Wurtemberg Centro / Stuttgart y Ludwigsburg",
+      "primary_city": "Stuttgart",
+      "sample_cities": "Stuttgart; Ludwigsburg; Esslingen am Neckar; Böblingen; Waiblingen"
+    },
+    {
+      "npa": "72",
+      "state": "Baden-Wurtemberg Noroeste / Karlsruhe y Baden-Baden",
+      "primary_city": "Karlsruhe",
+      "sample_cities": "Karlsruhe; Baden-Baden; Rastatt; Bruchsal"
+    },
+    {
+      "npa": "73",
+      "state": "Baden-Wurtemberg Este / Ulm y Göppingen",
+      "primary_city": "Ulm",
+      "sample_cities": "Ulm; Göppingen; Aalen; Heidenheim an der Brenz"
+    },
+    {
+      "npa": "74",
+      "state": "Baden-Wurtemberg Centro-Sur / Tubinga y Reutlingen",
+      "primary_city": "Tubinga",
+      "sample_cities": "Tubinga; Reutlingen; Rottweil; Horb am Neckar; Balingen"
+    },
+    {
+      "npa": "75",
+      "state": "Baden-Wurtemberg Sureste / Lago de Constanza",
+      "primary_city": "Ravensburg",
+      "sample_cities": "Ravensburg; Friedrichshafen; Konstanz; Singen; Biberach an der Riß"
+    },
+    {
+      "npa": "76",
+      "state": "Baden-Wurtemberg Suroeste / Friburgo",
+      "primary_city": "Friburgo de Brisgovia",
+      "sample_cities": "Friburgo de Brisgovia; Lörrach; Waldshut-Tiengen; Offenburg; Lahr"
+    },
+    {
+      "npa": "77",
+      "state": "Baden-Wurtemberg Sur / Selva Negra y Villingen",
+      "primary_city": "Villingen-Schwenningen",
+      "sample_cities": "Villingen-Schwenningen; Tuttlingen; Donaueschingen; Rottweil"
+    },
+    {
+      "npa": "78",
+      "state": "Baden-Wurtemberg Oeste / Freudenstadt y Kehl",
+      "primary_city": "Freudenstadt",
+      "sample_cities": "Freudenstadt; Kehl; Achern; Gaggenau"
+    },
+    {
+      "npa": "79",
+      "state": "Baden-Wurtemberg Noreste / Mannheim y Heidelberg",
+      "primary_city": "Mannheim",
+      "sample_cities": "Mannheim; Heidelberg; Weinheim; Sinsheim"
+    },
+    {
+      "npa": "80",
+      "state": "Baviera Sureste / Rosenheim y Bad Tölz",
+      "primary_city": "Rosenheim",
+      "sample_cities": "Rosenheim; Bad Tölz; Wasserburg am Inn; Miesbach"
+    },
+    {
+      "npa": "81",
+      "state": "Baviera Sur / Múnich y Dachau",
+      "primary_city": "Múnich",
+      "sample_cities": "Múnich; Dachau; Freising; Erding; Starnberg"
+    },
+    {
+      "npa": "82",
+      "state": "Baviera Suroeste / Augsburgo y Landsberg",
+      "primary_city": "Augsburgo",
+      "sample_cities": "Augsburgo; Landsberg am Lech; Günzburg; Mindelheim"
+    },
+    {
+      "npa": "83",
+      "state": "Baviera Sur / Algovia (Allgäu) y Kempten",
+      "primary_city": "Kempten (Allgäu)",
+      "sample_cities": "Kempten (Allgäu); Memmingen; Lindau; Kaufbeuren; Garmisch-Partenkirchen"
+    },
+    {
+      "npa": "84",
+      "state": "Baviera Centro-Norte / Ingolstadt y Pfaffenhofen",
+      "primary_city": "Ingolstadt",
+      "sample_cities": "Ingolstadt; Pfaffenhofen an der Ilm; Neuburg an der Donau; Eichstätt"
+    },
+    {
+      "npa": "85",
+      "state": "Baviera Sureste / Passau y Pfarrkirchen",
+      "primary_city": "Passau",
+      "sample_cities": "Passau; Pfarrkirchen; Deggendorf; Vilshofen"
+    },
+    {
+      "npa": "86",
+      "state": "Baviera Sureste / Traunstein y Mühldorf",
+      "primary_city": "Traunstein",
+      "sample_cities": "Traunstein; Mühldorf am Inn; Altötting; Bad Reichenhall; Berchtesgaden"
+    },
+    {
+      "npa": "87",
+      "state": "Baviera Centro-Este / Landshut y Freising",
+      "primary_city": "Landshut",
+      "sample_cities": "Landshut; Freising; Vilsbiburg; Mainburg"
+    },
+    {
+      "npa": "88",
+      "state": "Baviera Sur / Weilheim y Oberammergau",
+      "primary_city": "Weilheim in Oberbayern",
+      "sample_cities": "Weilheim in Oberbayern; Garmisch-Partenkirchen; Murnau; Schongau"
+    },
+    {
+      "npa": "89",
+      "state": "Baviera Sur / Área Metropolitana de Múnich",
+      "primary_city": "Múnich",
+      "sample_cities": "Múnich; Fürstenfeldbruck; Germering; Haar"
+    },
+    {
+      "npa": "90",
+      "state": "Baviera Franconia Media / Ansbach y Weißenburg",
+      "primary_city": "Ansbach",
+      "sample_cities": "Ansbach; Weißenburg in Bayern; Gunzenhausen; Rothenburg ob der Tauber"
+    },
+    {
+      "npa": "91",
+      "state": "Baviera Franconia Media / Núremberg y Erlangen",
+      "primary_city": "Núremberg",
+      "sample_cities": "Núremberg; Erlangen; Fürth; Schwabach; Neumarkt in der Oberpfalz"
+    },
+    {
+      "npa": "92",
+      "state": "Baviera Alta Franconia / Bayreuth y Hof",
+      "primary_city": "Bayreuth",
+      "sample_cities": "Bayreuth; Hof; Kulmbach; Marktredwitz"
+    },
+    {
+      "npa": "93",
+      "state": "Baviera Baja Franconia / Wurzburgo",
+      "primary_city": "Wurzburgo",
+      "sample_cities": "Wurzburgo; Kitzingen; Marktbreit; Ochsenfurt"
+    },
+    {
+      "npa": "94",
+      "state": "Baviera Alto Palatinado / Ratisbona y Straubing",
+      "primary_city": "Ratisbona",
+      "sample_cities": "Ratisbona; Straubing; Cham; Neumarkt in der Oberpfalz"
+    },
+    {
+      "npa": "95",
+      "state": "Baviera Alta Franconia / Bamberg y Coburgo",
+      "primary_city": "Bamberg",
+      "sample_cities": "Bamberg; Coburgo; Lichtenfels; Haßfurt"
+    },
+    {
+      "npa": "96",
+      "state": "Baviera Alto Palatinado Norte / Weiden y Amberg",
+      "primary_city": "Weiden in der Oberpfalz",
+      "sample_cities": "Weiden in der Oberpfalz; Amberg; Schwandorf; Tirschenreuth"
+    },
+    {
+      "npa": "97",
+      "state": "Baviera Baja Franconia Norte / Schweinfurt y Bad Kissingen",
+      "primary_city": "Schweinfurt",
+      "sample_cities": "Schweinfurt; Bad Kissingen; Bad Neustadt an der Saale; Mellrichstadt"
+    },
+    {
+      "npa": "98",
+      "state": "Baviera Franconia Media Oeste / Neustadt an der Aisch",
+      "primary_city": "Neustadt an der Aisch",
+      "sample_cities": "Neustadt an der Aisch; Bad Windsheim; Uffenheim"
+    },
+    {
+      "npa": "99",
+      "state": "Baviera Bosque Bávaro / Deggendorf y Regen",
+      "primary_city": "Deggendorf",
+      "sample_cities": "Deggendorf; Regen; Zwiesel; Plattling"
+    }
+  ]
+}
