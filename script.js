@@ -1,119 +1,229 @@
+// ==========================================
+// GEO PREFIX FINDER
+// ==========================================
 
 let prefijos = [];
 
+// ==========================================
+// PAÍSES QUE UTILIZAN ARCHIVOS JSON
+// ==========================================
+
+const archivosPaises = [
+    { archivo: "usa.json", pais: "Estados Unidos" },
+    { archivo: "canada.json", pais: "Canadá" },
+    { archivo: "russia.json", pais: "Rusia" },
+    { archivo: "ukraine.json", pais: "Ucrania" },
+    { archivo: "mexico.json", pais: "México" },
+    { archivo: "brasil.json", pais: "Brasil" }
+];
+
+// ==========================================
+// BRASIL: ESTADOS (PARA BUSCAR POR SIGLA)
+// ==========================================
+
+const estadosBrasil = {
+    AC: "Acre",
+    AL: "Alagoas",
+    AP: "Amapá",
+    AM: "Amazonas",
+    BA: "Bahia",
+    CE: "Ceará",
+    DF: "Distrito Federal",
+    ES: "Espírito Santo",
+    GO: "Goiás",
+    MA: "Maranhão",
+    MT: "Mato Grosso",
+    MS: "Mato Grosso do Sul",
+    MG: "Minas Gerais",
+    PA: "Pará",
+    PB: "Paraíba",
+    PR: "Paraná",
+    PE: "Pernambuco",
+    PI: "Piauí",
+    RJ: "Rio de Janeiro",
+    RN: "Rio Grande do Norte",
+    RS: "Rio Grande do Sul",
+    RO: "Rondônia",
+    RR: "Roraima",
+    SC: "Santa Catarina",
+    SP: "São Paulo",
+    SE: "Sergipe",
+    TO: "Tocantins"
+};
+
+// ==========================================
+// CARGAR TODOS LOS PREFIJOS
+// ==========================================
+
 async function cargarPrefijos() {
-    const resultado = document.getElementById("resultado");
+    prefijos = [];
+
+    console.log("Iniciando carga de bases de datos...");
+
+    // ======================================
+    // 1. CARGAR PAÍSES JSON
+    // ======================================
+
+    for (const item of archivosPaises) {
+        try {
+            const respuesta = await fetch(item.archivo);
+
+            if (!respuesta.ok) {
+                throw new Error("No se pudo cargar " + item.archivo);
+            }
+
+            const datos = await respuesta.json();
+            const filas = datos.rows || [];
+
+            const registros = filas.map(fila => ({
+                ...fila,
+                country: fila.country || item.pais
+            }));
+
+            prefijos.push(...registros);
+
+            console.log(item.pais + " cargado:", registros.length);
+        } catch (error) {
+            console.error("Error cargando " + item.pais, error);
+        }
+    }
+
+    // ======================================
+    // 2. JAPÓN
+    // ======================================
 
     try {
-        resultado.textContent = "Cargando bases de datos...";
+        const respuesta = await fetch("https://api.shirugear.com/tel/v1/areas.json");
 
-        const archivos = [
-            "usa.json",
-            "canada.json",
-            "russia.json",
-            "ukraine.json",
-            "mexico.json"
-        ];
-
-        const respuestas = await Promise.all(
-            archivos.map(archivo => fetch(archivo))
-        );
-
-        if (respuestas.some(respuesta => !respuesta.ok)) {
-            throw new Error("No se pudieron cargar todos los archivos");
+        if (!respuesta.ok) {
+            throw new Error("Error en API de Japón");
         }
 
-        const [datosUSA, datosCanada, datosRussia, datosUkraine, datosMexico] =
-            await Promise.all(respuestas.map(respuesta => respuesta.json()));
+        const datos = await respuesta.json();
+        const areas = Array.isArray(datos)
+            ? datos
+            : datos.data || datos.areas || [];
 
-        const usa = datosUSA.rows.map(lugar => ({
-            ...lugar,
-            country: "Estados Unidos"
-        }));
+        const japon = areas.map(area => {
+            const localidades = (area.sections || [])
+                .map(seccion => seccion.name)
+                .filter(Boolean);
 
-        const canada = datosCanada.rows.map(lugar => ({
-            ...lugar,
-            country: "Canadá"
-        }));
+            return {
+                npa: String(area.area_code),
+                country: "Japón",
+                state: (area.prefectures || []).join(", "),
+                state_code: "",
+                primary_city: localidades[0] || "No disponible",
+                sample_cities: localidades.join("; ")
+            };
+        });
 
-        const russia = datosRussia.rows.map(lugar => ({
-            ...lugar,
-            country: "Rusia"
-        }));
+        prefijos.push(...japon);
 
-        const ukraine = datosUkraine.rows.map(lugar => ({
-            ...lugar,
-            country: "Ucrania"
-        }));
-
-        const mexico = datosMexico.rows.map(lugar => ({
-            ...lugar,
-            country: "México"
-        }));
-
-        prefijos = [
-            ...usa,
-            ...canada,
-            ...russia,
-            ...ukraine,
-            ...mexico
-        ];
-
-        resultado.textContent =
-            "¡Bases de datos cargadas! Busca un código.";
-
-        console.log("Estados Unidos:", usa.length);
-        console.log("Canadá:", canada.length);
-        console.log("Rusia:", russia.length);
-        console.log("Ucrania:", ukraine.length);
-        console.log("México:", mexico.length);
-        console.log("TOTAL:", prefijos.length);
-
+        console.log("Japón cargado:", japon.length);
     } catch (error) {
-        resultado.textContent = "Error en la base de datos.";
-        console.error(error);
+        console.error("Error cargando Japón:", error);
     }
+
+    // ======================================
+    // 3. RESUMEN
+    // ======================================
+
+    console.log("TOTAL DE PREFIJOS:", prefijos.length);
+    console.log("Base de datos lista.");
 }
+
+// ==========================================
+// BUSCADOR
+// ==========================================
 
 function buscarPrefijo() {
-    const codigo = document.getElementById("prefix").value.trim();
+    const campo =
+        document.querySelector("#busqueda") ||
+        document.querySelector("#buscador") ||
+        document.querySelector("#codigo") ||
+        document.querySelector("#entrada") ||
+        document.querySelector("input");
+
     const resultado = document.getElementById("resultado");
 
-    if (prefijos.length === 0) {
-        resultado.textContent = "Las bases de datos no están cargadas.";
+    if (!campo || !resultado) {
+        console.error("No se encontró el buscador o resultado.");
         return;
     }
 
-    if (!codigo) {
-        resultado.textContent = "Escribe un código.";
+    // Limpia espacios y quita ceros iniciales si escriben "011"
+    const entradaRaw = campo.value.trim();
+    const entrada = entradaRaw.toLowerCase();
+    const entradaSinCeros = entrada.replace(/^0+/, "");
+    const estadoPorSigla = (estadosBrasil[entradaRaw.toUpperCase()] || "").toLowerCase();
+
+    resultado.innerHTML = "";
+
+    if (!entrada) {
+        resultado.textContent = "Escribe un número, país, estado o ciudad.";
         return;
     }
 
-    const encontrados = prefijos.filter(
-        lugar => String(lugar.npa) === codigo
-    );
+    const encontrados = prefijos.filter(lugar => {
+        const codigo = String(lugar.npa || "").toLowerCase();
+        const estado = String(lugar.state || "").toLowerCase();
+        const sigla = String(lugar.state_code || "").toLowerCase();
+        const ciudad = String(lugar.primary_city || "").toLowerCase();
+        const ciudades = String(lugar.sample_cities || "").toLowerCase();
+        const pais = String(lugar.country || "").toLowerCase();
 
-    if (encontrados.length > 0) {
-        resultado.innerHTML = encontrados.map(lugar => {
-            const ciudades = lugar.sample_cities
-                ? lugar.sample_cities.split(";").join(", ")
-                : "No disponibles";
+        return (
+            codigo === entrada ||
+            (entradaSinCeros && codigo === entradaSinCeros) ||
+            estado.includes(entrada) ||
+            (estadoPorSigla && estado.includes(estadoPorSigla)) ||
+            sigla === entrada ||
+            ciudad.includes(entrada) ||
+            ciudades.includes(entrada) ||
+            pais.includes(entrada)
+        );
+    });
 
-            return `
-                <h2>${lugar.country}</h2>
-                <h3>${lugar.state}</h3>
-                <p><strong>Código:</strong> ${lugar.npa}</p>
-                <p><strong>Ciudad principal:</strong> ${lugar.primary_city || "No disponible"}</p>
-                <p><strong>Ciudades asociadas:</strong> ${ciudades}</p>
-                <hr>
-            `;
-        }).join("");
-    } else {
-        resultado.innerHTML =
-            `<h3>Prefijo no encontrado: ${codigo}</h3>`;
+    if (encontrados.length === 0) {
+        resultado.textContent = "No se encontraron resultados.";
+        return;
     }
+
+    encontrados.forEach(lugar => {
+        const tarjeta = document.createElement("div");
+
+        const titulo = document.createElement("h3");
+        titulo.textContent = lugar.country || "País desconocido";
+
+        const codigo = document.createElement("p");
+        codigo.textContent = "Prefijo: " + lugar.npa;
+
+        const estado = document.createElement("p");
+        estado.textContent = "Estado / región: " + (lugar.state || "No disponible");
+
+        const ciudad = document.createElement("p");
+        ciudad.textContent = "Ciudad principal: " + (lugar.primary_city || "No disponible");
+
+        const ciudades = document.createElement("p");
+        ciudades.textContent = "Ciudades: " + (lugar.sample_cities || "No disponibles");
+
+        tarjeta.append(titulo, codigo, estado, ciudad, ciudades);
+        resultado.appendChild(tarjeta);
+    });
+
+    console.log("Resultados encontrados:", encontrados.length);
 }
 
+// ==========================================
+// CONECTAR BUSCADOR
+// ==========================================
+
 window.buscarPrefijo = buscarPrefijo;
+
+// ==========================================
+// INICIAR APLICACIÓN
+// ==========================================
 
 cargarPrefijos();
