@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "name": "Croatia Area Code Database",
+    "country": "Croatia",
+    "country_code": "+385"
+  },
+  "rows": [
+    {
+      "npa": "1",
+      "state": "Ciudad de Zagreb",
+      "primary_city": "Zagreb",
+      "sample_cities": "Zagreb; Sesvete"
+    },
+    {
+      "npa": "40",
+      "state": "Međimurje",
+      "primary_city": "Čakovec",
+      "sample_cities": "Čakovec; Prelog; Mursko Središće"
+    },
+    {
+      "npa": "42",
+      "state": "Varaždin",
+      "primary_city": "Varaždin",
+      "sample_cities": "Varaždin; Ludbreg; Novi Marof; Ivanec"
+    },
+    {
+      "npa": "49",
+      "state": "Krapina-Zagorje",
+      "primary_city": "Krapina",
+      "sample_cities": "Krapina; Zabok; Zlatar; Pregrada; Donja Stubica"
+    },
+    {
+      "npa": "48",
+      "state": "Koprivnica-Križevci",
+      "primary_city": "Koprivnica",
+      "sample_cities": "Koprivnica; Križevci; Đurđevac"
+    },
+    {
+      "npa": "43",
+      "state": "Bjelovar-Bilogora",
+      "primary_city": "Bjelovar",
+      "sample_cities": "Bjelovar; Daruvar; Garešnica; Čazma; Grubišno Polje"
+    },
+    {
+      "npa": "44",
+      "state": "Sisak-Moslavina",
+      "primary_city": "Sisak",
+      "sample_cities": "Sisak; Petrinja; Kutina; Novska; Glina"
+    },
+    {
+      "npa": "47",
+      "state": "Karlovac",
+      "primary_city": "Karlovac",
+      "sample_cities": "Karlovac; Ogulin; Duga Resa; Ozalj; Slunj"
+    },
+    {
+      "npa": "33",
+      "state": "Virovitica-Podravina",
+      "primary_city": "Virovitica",
+      "sample_cities": "Virovitica; Slatina; Orahovica; Pitomača"
+    },
+    {
+      "npa": "31",
+      "state": "Osijek-Baranja",
+      "primary_city": "Osijek",
+      "sample_cities": "Osijek; Đakovo; Našice; Beli Manastir; Valpovo; Donji Miholjac"
+    },
+    {
+      "npa": "32",
+      "state": "Vukovar-Srijem",
+      "primary_city": "Vinkovci",
+      "sample_cities": "Vinkovci; Vukovar; Županja; Ilok"
+    },
+    {
+      "npa": "34",
+      "state": "Požega-Slavonija",
+      "primary_city": "Požega",
+      "sample_cities": "Požega; Pakrac; Lipik; Pleternica; Kutjevo"
+    },
+    {
+      "npa": "35",
+      "state": "Brod-Posavina",
+      "primary_city": "Slavonski Brod",
+      "sample_cities": "Slavonski Brod; Nova Gradiška"
+    },
+    {
+      "npa": "52",
+      "state": "Istria",
+      "primary_city": "Pula",
+      "sample_cities": "Pula; Rovinj; Poreč; Umag; Labin; Pazin"
+    },
+    {
+      "npa": "51",
+      "state": "Primorje-Gorski Kotar",
+      "primary_city": "Rijeka",
+      "sample_cities": "Rijeka; Opatija; Crikvenica; Krk; Mali Lošinj; Delnice"
+    },
+    {
+      "npa": "53",
+      "state": "Lika-Senj",
+      "primary_city": "Gospić",
+      "sample_cities": "Gospić; Senj; Otočac; Novalja"
+    },
+    {
+      "npa": "23",
+      "state": "Zadar",
+      "primary_city": "Zadar",
+      "sample_cities": "Zadar; Biograd na Moru; Benkovac; Pag"
+    },
+    {
+      "npa": "22",
+      "state": "Šibenik-Knin",
+      "primary_city": "Šibenik",
+      "sample_cities": "Šibenik; Knin; Vodice; Drniš; Skradin"
+    },
+    {
+      "npa": "21",
+      "state": "Split-Dalmacia",
+      "primary_city": "Split",
+      "sample_cities": "Split; Sinj; Makarska; Trogir; Kaštela; Hvar"
+    },
+    {
+      "npa": "20",
+      "state": "Dubrovnik-Neretva",
+      "primary_city": "Dubrovnik",
+      "sample_cities": "Dubrovnik; Metković; Ploče; Korčula; Vela Luka"
+    }
+  ]
+}
