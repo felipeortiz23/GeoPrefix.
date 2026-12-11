@@ -1,3 +1,150 @@
+// ==========================================
+// GEO PREFIX FINDER
+// ==========================================
+
+let prefijos = [];
+
+// ==========================================
+// PAÍSES QUE UTILIZAN ARCHIVOS JSON
+// ==========================================
+
+const archivosPaises = [
+    { archivo: "usa.json", pais: "Estados Unidos" },
+    { archivo: "canada.json", pais: "Canadá" },
+    { archivo: "russia.json", pais: "Rusia" },
+    { archivo: "ukraine.json", pais: "Ucrania" },
+    { archivo: "mexico.json", pais: "México" },
+    { archivo: "brasil.json", pais: "Brasil" },
+    { archivo: "francia.json", pais: "Francia" },
+    { archivo: "republica_checa.json", pais: "República Checa" },
+    { archivo: "bulgaria.json", pais: "Bulgaria" },
+    { archivo: "croacia.json", pais: "Croacia" },
+    { archivo: "alemania.json", pais: "Alemania" },
+    { archivo: "grecia.json", pais: "Grecia" },
+    { archivo: "hungria.json", pais: "Hungría" }
+];
+
+// ==========================================
+// BRASIL: ESTADOS (PARA BUSCAR POR SIGLA)
+// ==========================================
+
+const estadosBrasil = {
+    AC: "Acre",
+    AL: "Alagoas",
+    AP: "Amapá",
+    AM: "Amazonas",
+    BA: "Bahia",
+    CE: "Ceará",
+    DF: "Distrito Federal",
+    ES: "Espírito Santo",
+    GO: "Goiás",
+    MA: "Maranhão",
+    MT: "Mato Grosso",
+    MS: "Mato Grosso do Sul",
+    MG: "Minas Gerais",
+    PA: "Pará",
+    PB: "Paraíba",
+    PR: "Paraná",
+    PE: "Pernambuco",
+    PI: "Piauí",
+    RJ: "Rio de Janeiro",
+    RN: "Rio Grande do Norte",
+    RS: "Rio Grande do Sul",
+    RO: "Rondônia",
+    RR: "Roraima",
+    SC: "Santa Catarina",
+    SP: "São Paulo",
+    SE: "Sergipe",
+    TO: "Tocantins"
+};
+
+// ==========================================
+// CARGAR TODOS LOS PREFIJOS
+// ==========================================
+
+async function cargarPrefijos() {
+    prefijos = [];
+
+    console.log("Iniciando carga de bases de datos...");
+
+    // ======================================
+    // 1. CARGAR PAÍSES JSON
+    // ======================================
+
+    for (const item of archivosPaises) {
+        try {
+            const respuesta = await fetch(item.archivo);
+
+            if (!respuesta.ok) {
+                throw new Error("No se pudo cargar " + item.archivo);
+            }
+
+            const datos = await respuesta.json();
+            const filas = datos.rows || [];
+
+            const registros = filas.map(fila => ({
+                ...fila,
+                country: fila.country || item.pais
+            }));
+
+            prefijos.push(...registros);
+
+            console.log(item.pais + " cargado:", registros.length);
+        } catch (error) {
+            console.error("Error cargando " + item.pais, error);
+        }
+    }
+
+    // ======================================
+    // 2. JAPÓN
+    // ======================================
+
+    try {
+        const respuesta = await fetch("https://api.shirugear.com/tel/v1/areas.json");
+
+        if (!respuesta.ok) {
+            throw new Error("Error en API de Japón");
+        }
+
+        const datos = await respuesta.json();
+        const areas = Array.isArray(datos)
+            ? datos
+            : datos.data || datos.areas || [];
+
+        const japon = areas.map(area => {
+            const localidades = (area.sections || [])
+                .map(seccion => seccion.name)
+                .filter(Boolean);
+
+            return {
+                npa: String(area.area_code),
+                country: "Japón",
+                state: (area.prefectures || []).join(", "),
+                state_code: "",
+                primary_city: localidades[0] || "No disponible",
+                sample_cities: localidades.join("; ")
+            };
+        });
+
+        prefijos.push(...japon);
+
+        console.log("Japón cargado:", japon.length);
+    } catch (error) {
+        console.error("Error cargando Japón:", error);
+    }
+
+    // ======================================
+    // 3. RESUMEN
+    // ======================================
+
+    console.log("TOTAL DE PREFIJOS:", prefijos.length);
+    console.log("Base de datos lista.");
+}
+
+// ==========================================
+// BUSCADOR
+// ==========================================
+
 function buscarPrefijo() {
     const campo =
         document.querySelector("#busqueda") ||
@@ -22,6 +169,7 @@ function buscarPrefijo() {
 
     const entrada = String(campo.value || "").trim().toLowerCase();
     const entradaSinCeros = entrada.replace(/^0+/, "");
+    const estadoPorSigla = (estadosBrasil[entrada.toUpperCase()] || "").toLowerCase();
 
     if (!entrada) {
         resultado.innerHTML = "";
@@ -46,6 +194,7 @@ function buscarPrefijo() {
         return (
             coincideCodigo ||
             estado.includes(entrada) ||
+            (estadoPorSigla && estado.includes(estadoPorSigla)) ||
             sigla === entrada ||
             ciudad.includes(entrada) ||
             ciudades.includes(entrada) ||
@@ -85,3 +234,15 @@ function buscarPrefijo() {
 
     console.log("Resultados encontrados:", encontrados.length);
 }
+
+// ==========================================
+// CONECTAR BUSCADOR
+// ==========================================
+
+window.buscarPrefijo = buscarPrefijo;
+
+// ==========================================
+// INICIAR APLICACIÓN
+// ==========================================
+
+cargarPrefijos();
