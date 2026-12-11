@@ -22,7 +22,7 @@ const archivosPaises = [
     { archivo: "alemania.json", pais: "Alemania" },
     { archivo: "grecia.json", pais: "Grecia" }
 ];
-
+;
 // ==========================================
 // BRASIL: ESTADOS (PARA BUSCAR POR SIGLA)
 // ==========================================
@@ -172,28 +172,42 @@ function buscarPrefijo() {
         return;
     }
 
+    const entradaLimpia = String(entrada || "").trim().toLowerCase();
+    const entradaSinCerosLimpia = entradaLimpia.replace(/^0+/, "");
+
     const encontrados = prefijos.filter(lugar => {
-        const codigo = String(lugar.npa || "").toLowerCase();
+        const codigo = String(lugar.npa || "").trim().toLowerCase();
+        const codigoSinCeros = codigo.replace(/^0+/, "");
         const estado = String(lugar.state || "").toLowerCase();
         const sigla = String(lugar.state_code || "").toLowerCase();
         const ciudad = String(lugar.primary_city || "").toLowerCase();
         const ciudades = String(lugar.sample_cities || "").toLowerCase();
         const pais = String(lugar.country || "").toLowerCase();
 
+        const coincideCodigo =
+            Boolean(entradaLimpia) &&
+            (
+                codigo === entradaLimpia ||
+                (entradaSinCerosLimpia && codigo === entradaSinCerosLimpia) ||
+                (entradaSinCerosLimpia && codigoSinCeros === entradaSinCerosLimpia)
+            );
+
         return (
-            codigo === entrada ||
-            (entradaSinCeros && codigo === entradaSinCeros) ||
-            estado.includes(entrada) ||
-            (estadoPorSigla && estado.includes(estadoPorSigla)) ||
-            sigla === entrada ||
-            ciudad.includes(entrada) ||
-            ciudades.includes(entrada) ||
-            pais.includes(entrada)
+            coincideCodigo ||
+            estado.includes(entradaLimpia) ||
+            (typeof estadoPorSigla !== "undefined" && estadoPorSigla && estado.includes(estadoPorSigla)) ||
+            sigla === entradaLimpia ||
+            ciudad.includes(entradaLimpia) ||
+            ciudades.includes(entradaLimpia) ||
+            pais.includes(entradaLimpia)
         );
     });
 
+    resultado.innerHTML = "";
+
     if (encontrados.length === 0) {
         resultado.textContent = "No se encontraron resultados.";
+        console.log("Resultados encontrados:", 0);
         return;
     }
 
@@ -220,7 +234,6 @@ function buscarPrefijo() {
     });
 
     console.log("Resultados encontrados:", encontrados.length);
-}
 
 // ==========================================
 // CONECTAR BUSCADOR
