@@ -21,7 +21,7 @@ const archivosPaises = [
     { archivo: "croacia.json", pais: "Croacia" },
     { archivo: "alemania.json", pais: "Alemania" },
     { archivo: "grecia.json", pais: "Grecia" },
-    { archivo: "hungria.json", pais: "Hungría" }
+    { archivo: "hungria.json", pais: "Hungría" },
     { archivo: "irlanda.json", pais: "Irlanda" }
 ];
 
@@ -187,63 +187,4 @@ function buscarPrefijo() {
         const ciudades = String(lugar.sample_cities || "").toLowerCase();
         const pais = String(lugar.country || "").toLowerCase();
 
-        const coincideCodigo =
-            codigo === entrada ||
-            (entradaSinCeros && codigo === entradaSinCeros) ||
-            (entradaSinCeros && codigoSinCeros === entradaSinCeros);
-
-        return (
-            coincideCodigo ||
-            estado.includes(entrada) ||
-            (estadoPorSigla && estado.includes(estadoPorSigla)) ||
-            sigla === entrada ||
-            ciudad.includes(entrada) ||
-            ciudades.includes(entrada) ||
-            pais.includes(entrada)
-        );
-    });
-
-    resultado.innerHTML = "";
-
-    if (encontrados.length === 0) {
-        resultado.textContent = "No se encontraron resultados.";
-        console.log("Resultados encontrados:", 0);
-        return;
-    }
-
-    encontrados.forEach(lugar => {
-        const tarjeta = document.createElement("div");
-
-        const titulo = document.createElement("h3");
-        titulo.textContent = lugar.country || "País desconocido";
-
-        const codigo = document.createElement("p");
-        codigo.textContent = "Prefijo: " + lugar.npa;
-
-        const estado = document.createElement("p");
-        estado.textContent = "Estado / región: " + (lugar.state || "No disponible");
-
-        const ciudad = document.createElement("p");
-        ciudad.textContent = "Ciudad principal: " + (lugar.primary_city || "No disponible");
-
-        const ciudades = document.createElement("p");
-        ciudades.textContent = "Ciudades: " + (lugar.sample_cities || "No disponibles");
-
-        tarjeta.append(titulo, codigo, estado, ciudad, ciudades);
-        resultado.appendChild(tarjeta);
-    });
-
-    console.log("Resultados encontrados:", encontrados.length);
-}
-
-// ==========================================
-// CONECTAR BUSCADOR
-// ==========================================
-
-window.buscarPrefijo = buscarPrefijo;
-
-// ==========================================
-// INICIAR APLICACIÓN
-// ==========================================
-
-cargarPrefijos();
+        const coincide
