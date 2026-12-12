@@ -22,6 +22,7 @@ const archivosPaises = [
     { archivo: "alemania.json", pais: "Alemania" },
     { archivo: "grecia.json", pais: "Grecia" },
     { archivo: "hungria.json", pais: "Hungría" }
+    { archivo: "irlanda.json", pais: "Irlanda" }
 ];
 
 // ==========================================
