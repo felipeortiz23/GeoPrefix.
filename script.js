@@ -60,6 +60,33 @@ const estadosBrasil = {
 };
 
 // ==========================================
+// ACTUALIZAR SELECTOR DE PAÍSES
+// ==========================================
+
+function actualizarSelectorPaises() {
+    const selector = document.querySelector("#paisFiltro");
+    if (!selector) return;
+
+    const seleccionAnterior = selector.value;
+
+    const paisesUnicos = [...new Set(prefijos.map(p => p.country).filter(Boolean))]
+        .sort((a, b) => a.localeCompare(b, "es"));
+
+    selector.innerHTML = '<option value="">Todos los países</option>';
+
+    paisesUnicos.forEach(pais => {
+        const opcion = document.createElement("option");
+        opcion.value = pais;
+        opcion.textContent = pais;
+        selector.appendChild(opcion);
+    });
+
+    if (seleccionAnterior && paisesUnicos.includes(seleccionAnterior)) {
+        selector.value = seleccionAnterior;
+    }
+}
+
+// ==========================================
 // CARGAR TODOS LOS PREFIJOS
 // ==========================================
 
@@ -135,8 +162,10 @@ async function cargarPrefijos() {
     }
 
     // ======================================
-    // 3. RESUMEN
+    // 3. ACTUALIZAR SELECTOR Y RESUMEN
     // ======================================
+
+    actualizarSelectorPaises();
 
     console.log("TOTAL DE PREFIJOS:", prefijos.length);
     console.log("Base de datos lista.");
@@ -148,11 +177,14 @@ async function cargarPrefijos() {
 
 function buscarPrefijo() {
     const campo =
+        document.querySelector("#prefix") ||
         document.querySelector("#busqueda") ||
         document.querySelector("#buscador") ||
         document.querySelector("#codigo") ||
         document.querySelector("#entrada") ||
         document.querySelector("input");
+
+    const selectorPais = document.querySelector("#paisFiltro");
 
     const resultado =
         document.querySelector("#resultado") ||
@@ -168,15 +200,16 @@ function buscarPrefijo() {
         return;
     }
 
-    const entrada = String(campo.value || "").trim().toLowerCase();
-    const entradaSinCeros = entrada.replace(/^0+/, "");
-    const estadoPorSigla = (estadosBrasil[entrada.toUpperCase()] || "").toLowerCase();
+    const textoCrudo = String(campo.value || "").trim().toLowerCase();
+    const paisSeleccionado = selectorPais ? selectorPais.value.trim().toLowerCase() : "";
 
-    if (!entrada) {
+    if (!textoCrudo && !paisSeleccionado) {
         resultado.innerHTML = "";
         resultado.textContent = "Escribe un prefijo, ciudad o país para buscar.";
         return;
     }
+
+    const partes = textoCrudo.split(/\s+/).filter(Boolean);
 
     const encontrados = (typeof prefijos !== "undefined" ? prefijos : []).filter(lugar => {
         const codigo = String(lugar.npa || "").trim().toLowerCase();
@@ -187,20 +220,55 @@ function buscarPrefijo() {
         const ciudades = String(lugar.sample_cities || "").toLowerCase();
         const pais = String(lugar.country || "").toLowerCase();
 
-        const coincideCodigo =
-            codigo === entrada ||
-            (entradaSinCeros && codigo === entradaSinCeros) ||
-            (entradaSinCeros && codigoSinCeros === entradaSinCeros);
+        if (paisSeleccionado && pais !== paisSeleccionado) {
+            return false;
+        }
 
-        return (
-            coincideCodigo ||
-            estado.includes(entrada) ||
-            (estadoPorSigla && estado.includes(estadoPorSigla)) ||
-            sigla === entrada ||
-            ciudad.includes(entrada) ||
-            ciudades.includes(entrada) ||
-            pais.includes(entrada)
-        );
+        if (!textoCrudo) {
+            return true;
+        }
+
+        const coincideFraseCompleta = (() => {
+            const entradaSinCeros = textoCrudo.replace(/^0+/, "");
+            const estadoPorSigla = (estadosBrasil[textoCrudo.toUpperCase()] || "").toLowerCase();
+            const coincideCodigo =
+                codigo === textoCrudo ||
+                (entradaSinCeros && codigo === entradaSinCeros) ||
+                (entradaSinCeros && codigoSinCeros === entradaSinCeros);
+
+            return (
+                coincideCodigo ||
+                estado.includes(textoCrudo) ||
+                (estadoPorSigla && estado.includes(estadoPorSigla)) ||
+                sigla === textoCrudo ||
+                ciudad.includes(textoCrudo) ||
+                ciudades.includes(textoCrudo) ||
+                pais.includes(textoCrudo)
+            );
+        })();
+
+        if (coincideFraseCompleta) {
+            return true;
+        }
+
+        return partes.every(parte => {
+            const parteSinCeros = parte.replace(/^0+/, "");
+            const estadoPorSiglaParte = (estadosBrasil[parte.toUpperCase()] || "").toLowerCase();
+            const coincideCodigoParte =
+                codigo === parte ||
+                (parteSinCeros && codigo === parteSinCeros) ||
+                (parteSinCeros && codigoSinCeros === parteSinCeros);
+
+            return (
+                coincideCodigoParte ||
+                estado.includes(parte) ||
+                (estadoPorSiglaParte && estado.includes(estadoPorSiglaParte)) ||
+                sigla === parte ||
+                ciudad.includes(parte) ||
+                ciudades.includes(parte) ||
+                pais.includes(parte)
+            );
+        });
     });
 
     resultado.innerHTML = "";
