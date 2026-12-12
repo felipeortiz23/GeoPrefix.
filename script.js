@@ -23,7 +23,8 @@ const archivosPaises = [
     { archivo: "grecia.json", pais: "Grecia" },
     { archivo: "hungria.json", pais: "Hungría" },
     { archivo: "irlanda.json", pais: "Irlanda" },
-    { archivo: "italia.json", pais: "Italia" }
+    { archivo: "italia.json", pais: "Italia" },
+    { archivo: "holanda.json", pais: "Holanda" }
 ];
 
 // ==========================================
@@ -59,6 +60,23 @@ const estadosBrasil = {
     SE: "Sergipe",
     TO: "Tocantins"
 };
+
+// ==========================================
+// OBTENER PREFIJO DESDE CUALQUIER CAMPO
+// ==========================================
+
+function obtenerPrefijoRegistro(lugar) {
+    if (!lugar) return "";
+
+    return String(
+        lugar.npa ??
+        lugar.prefix ??
+        lugar.area_code ??
+        lugar.code ??
+        lugar.prefijo ??
+        ""
+    ).trim();
+}
 
 // ==========================================
 // ACTUALIZAR SELECTOR DE PAÍSES
@@ -110,15 +128,17 @@ async function cargarPrefijos() {
 
             const datos = await respuesta.json();
             const filas = datos.rows || [];
+            const paisPorDefecto = (datos.meta && datos.meta.country) || item.pais;
 
             const registros = filas.map(fila => ({
                 ...fila,
-                country: fila.country || item.pais
+                npa: obtenerPrefijoRegistro(fila),
+                country: fila.country || paisPorDefecto
             }));
 
             prefijos.push(...registros);
 
-            console.log(item.pais + " cargado:", registros.length);
+            console.log(paisPorDefecto + " cargado:", registros.length);
         } catch (error) {
             console.error("Error cargando " + item.pais, error);
         }
@@ -146,7 +166,7 @@ async function cargarPrefijos() {
                 .filter(Boolean);
 
             return {
-                npa: String(area.area_code),
+                npa: String(area.area_code || "").trim(),
                 country: "Japón",
                 state: (area.prefectures || []).join(", "),
                 state_code: "",
@@ -213,7 +233,7 @@ function buscarPrefijo() {
     const partes = textoCrudo.split(/\s+/).filter(Boolean);
 
     const encontrados = (typeof prefijos !== "undefined" ? prefijos : []).filter(lugar => {
-        const codigo = String(lugar.npa || "").trim().toLowerCase();
+        const codigo = obtenerPrefijoRegistro(lugar).toLowerCase();
         const codigoSinCeros = codigo.replace(/^0+/, "");
         const estado = String(lugar.state || "").toLowerCase();
         const sigla = String(lugar.state_code || "").toLowerCase();
@@ -286,8 +306,9 @@ function buscarPrefijo() {
         const titulo = document.createElement("h3");
         titulo.textContent = lugar.country || "País desconocido";
 
+        const codigoTexto = obtenerPrefijoRegistro(lugar) || "No disponible";
         const codigo = document.createElement("p");
-        codigo.textContent = "Prefijo: " + lugar.npa;
+        codigo.textContent = "Prefijo: " + codigoTexto;
 
         const estado = document.createElement("p");
         estado.textContent = "Estado / región: " + (lugar.state || "No disponible");
