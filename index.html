@@ -1,4 +1,3 @@
-<
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -17,13 +16,33 @@
         <p>Buscador de prefijos telefónicos del mundo</p>
 
         <div class="search">
-    <input
-        type="text"
-        id="prefix"
-        placeholder="Introduce un prefijo..."
-    >
-    <button onclick="buscarPrefijo()">Buscar</button>
-</div>
+            <select id="paisFiltro" onchange="buscarPrefijo()">
+                <option value="">Todos los países</option>
+                <option value="Estados Unidos">Estados Unidos (+1)</option>
+                <option value="Canadá">Canadá (+1)</option>
+                <option value="Rusia">Rusia (+7)</option>
+                <option value="Ucrania">Ucrania (+380)</option>
+                <option value="México">México (+52)</option>
+                <option value="Brasil">Brasil (+55)</option>
+                <option value="Francia">Francia (+33)</option>
+                <option value="República Checa">República Checa (+420)</option>
+                <option value="Bulgaria">Bulgaria (+359)</option>
+                <option value="Croacia">Croacia (+385)</option>
+                <option value="Alemania">Alemania (+49)</option>
+                <option value="Grecia">Grecia (+30)</option>
+                <option value="Hungría">Hungría (+36)</option>
+                <option value="Irlanda">Irlanda (+353)</option>
+                <option value="Japón">Japón (+81)</option>
+            </select>
+
+            <input
+                type="text"
+                id="prefix"
+                placeholder="Introduce un prefijo..."
+                onkeydown="if (event.key === 'Enter') buscarPrefijo()"
+            >
+            <button onclick="buscarPrefijo()">Buscar</button>
+        </div>
 
         <div id="resultado">
             <p>Esperando búsqueda...</p>
@@ -32,7 +51,6 @@
     </div> 
     
     <script src="script.js"></script>
-
 
 </body>
 </html>
