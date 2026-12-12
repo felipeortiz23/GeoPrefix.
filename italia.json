@@ -1,0 +1,31 @@
+{
+  "rows": [
+    { "npa": "010", "country": "Italia", "state": "Liguria", "primary_city": "Génova", "sample_cities": "Génova; Rapallo; Chiavari" },
+    { "npa": "011", "country": "Italia", "state": "Piamonte", "primary_city": "Turín", "sample_cities": "Turín; Moncalieri; Rivoli" },
+    { "npa": "02", "country": "Italia", "state": "Lombardía", "primary_city": "Milán", "sample_cities": "Milán; Monza; Sesto San Giovanni" },
+    { "npa": "030", "country": "Italia", "state": "Lombardía", "primary_city": "Brescia", "sample_cities": "Brescia; Desenzano del Garda" },
+    { "npa": "031", "country": "Italia", "state": "Lombardía", "primary_city": "Como", "sample_cities": "Como; Cantù" },
+    { "npa": "035", "country": "Italia", "state": "Lombardía", "primary_city": "Bérgamo", "sample_cities": "Bérgamo; Treviglio" },
+    { "npa": "040", "country": "Italia", "state": "Friuli-Venecia Julia", "primary_city": "Trieste", "sample_cities": "Trieste; Muggia" },
+    { "npa": "041", "country": "Italia", "state": "Véneto", "primary_city": "Venecia", "sample_cities": "Venecia; Mestre; Chioggia" },
+    { "npa": "045", "country": "Italia", "state": "Véneto", "primary_city": "Verona", "sample_cities": "Verona; Villafranca di Verona" },
+    { "npa": "049", "country": "Italia", "state": "Véneto", "primary_city": "Padua", "sample_cities": "Padua; Abano Terme" },
+    { "npa": "050", "country": "Italia", "state": "Toscana", "primary_city": "Pisa", "sample_cities": "Pisa; Pontedera" },
+    { "npa": "051", "country": "Italia", "state": "Emilia-Romaña", "primary_city": "Bolonia", "sample_cities": "Bolonia; Imola" },
+    { "npa": "055", "country": "Italia", "state": "Toscana", "primary_city": "Florencia", "sample_cities": "Florencia; Prato; Empoli" },
+    { "npa": "059", "country": "Italia", "state": "Emilia-Romaña", "primary_city": "Módena", "sample_cities": "Módena; Carpi; Sassuolo" },
+    { "npa": "06", "country": "Italia", "state": "Lacio", "primary_city": "Roma", "sample_cities": "Roma; Tivoli; Fiumicino" },
+    { "npa": "070", "country": "Italia", "state": "Cerdeña", "primary_city": "Cagliari", "sample_cities": "Cagliari; Quartu Sant'Elena" },
+    { "npa": "071", "country": "Italia", "state": "Marcas", "primary_city": "Ancona", "sample_cities": "Ancona; Jesi; Senigallia" },
+    { "npa": "075", "country": "Italia", "state": "Umbría", "primary_city": "Perugia", "sample_cities": "Perugia; Assisi" },
+    { "npa": "079", "country": "Italia", "state": "Cerdeña", "primary_city": "Sassari", "sample_cities": "Sassari; Alghero" },
+    { "npa": "080", "country": "Italia", "state": "Apulia", "primary_city": "Bari", "sample_cities": "Bari; Altamura; Molfetta" },
+    { "npa": "081", "country": "Italia", "state": "Campania", "primary_city": "Nápoles", "sample_cities": "Nápoles; Torre del Greco; Castellammare di Stabia" },
+    { "npa": "085", "country": "Italia", "state": "Abruzos", "primary_city": "Pescara", "sample_cities": "Pescara; Montesilvano" },
+    { "npa": "089", "country": "Italia", "state": "Campania", "primary_city": "Salerno", "sample_cities": "Salerno; Battipaglia" },
+    { "npa": "090", "country": "Italia", "state": "Sicilia", "primary_city": "Mesina", "sample_cities": "Mesina; Milazzo" },
+    { "npa": "091", "country": "Italia", "state": "Sicilia", "primary_city": "Palermo", "sample_cities": "Palermo; Bagheria" },
+    { "npa": "095", "country": "Italia", "state": "Sicilia", "primary_city": "Catania", "sample_cities": "Catania; Acireale" },
+    { "npa": "099", "country": "Italia", "state": "Apulia", "primary_city": "Tarento", "sample_cities": "Tarento; Martina Franca" }
+  ]
+}
